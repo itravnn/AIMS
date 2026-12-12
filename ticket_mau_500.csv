@@ -1,0 +1,501 @@
+﻿Mã ticket,Tiêu đề,Nội dung,Loại thông tin nhạy cảm,Giá trị gán nhãn
+NEW-001,Lỗi đăng nhập,Nhân viên báo mật khẩu: Demo!123; không đăng nhập được.,PASSWORD,Demo!123
+NEW-002,Không nhận OTP,Khách hàng Trần Minh Demo dùng số 0912345678 nhưng chưa nhận OTP.,PERSON; PHONE,Trần Minh Demo; 0912345678
+NEW-003,Lỗi hồ sơ,CCCD 000000000123 không đồng bộ.,CCCD,000000000123
+NEW-004,Lỗi mail,Gửi đến demo@example.com bị trả lại.,EMAIL,demo@example.com
+NEW-005,Mất kết nối,Không ping được 10.20.30.40 từ máy trạm.,IP_ADDRESS,10.20.30.40
+NEW-006,Lỗi API,API Key=demo_key_77; phản hồi 401.,API_KEY,demo_key_77
+NEW-007,Lỗi API đối tác,Header Authorization: Bearer demo-token-abc trả về 403.,TOKEN,demo-token-abc
+NEW-008,Tra soát,STK: 1234567890; giao dịch đang treo.,BANK_ACCOUNT,1234567890
+NEW-009,Tra soát thẻ,Thẻ 4111 1111 1111 1111 bị từ chối.,CARD_NUMBER,4111 1111 1111 1111
+NEW-010,Lỗi dữ liệu,Dư nợ: 25 triệu đồng; hiển thị sai.,FINANCIAL_AMOUNT,25 triệu đồng
+NEW-011,Lỗi bảng lương,Lương của nhân viên là 18 triệu đồng nhưng hiển thị sai.,SALARY,18 triệu đồng
+NEW-012,Lỗi HRM,Mã nhân viên: NV-DEMO-42; chưa đồng bộ.,EMPLOYEE_ID,NV-DEMO-42
+NEW-013,Lỗi máy chủ,hostname: APP-DEMO-02; dịch vụ bị dừng.,HOSTNAME,APP-DEMO-02
+NEW-014,Lỗi database,Không truy vấn được schema LOAN_DEMO_PROD.,DATABASE,LOAN_DEMO_PROD
+NEW-015,Lỗi portal,Không mở được https://portal.internal.example/login.,INTERNAL_URL,https://portal.internal.example/login
+NEW-016,Lỗi thông tin,"Địa chỉ: 12 đường Demo, Hà Nội; không lưu được.",ADDRESS,"12 đường Demo, Hà Nội"
+NEW-017,Lỗi liên hệ,SĐT 090 123 4567 không cập nhật được.,PHONE,090 123 4567
+NEW-018,Lỗi tài khoản,username: demo_admin; bị khóa.,USERNAME,demo_admin
+NEW-019,Lỗi cấu hình,Secret Key: demo_secret_22; không hợp lệ.,SECRET_KEY,demo_secret_22
+NEW-020,Lỗi quy tắc,Quy tắc nội bộ: Hạn mức demo 250 triệu; chưa cập nhật.,BUSINESS_SECRET,Hạn mức demo 250 triệu
+NEW-021,Lỗi phê duyệt,Chính sách chưa công bố cho phép duyệt tự động khoản vay dưới 80 triệu nhưng hệ thống chưa áp dụng.,BUSINESS_SECRET,duyệt tự động khoản vay dưới 80 triệu
+NEW-022,Lỗi dự án,Dự án mật: DEMO ORION; không mở được tài liệu.,CONFIDENTIAL_PROJECT,DEMO ORION
+NEW-023,Lỗi hồ sơ,"Họ tên: Lê Minh Demo, nhờ kiểm tra lỗi đồng bộ.",PERSON,Lê Minh Demo
+NEW-024,Lỗi truy cập,"Tài khoản svc_demo bị khóa, IP 192.168.5.12.",USERNAME; IP_ADDRESS,svc_demo; 192.168.5.12
+NEW-025,Lỗi giao dịch,Số dư: 500000 VNĐ; số tài khoản: 9876543210.,FINANCIAL_AMOUNT; BANK_ACCOUNT,500000 VNĐ; 9876543210
+NEW-026,Máy in lỗi,Máy in tầng 2 bị kẹt giấy.,,
+NEW-027,Lỗi ứng dụng,Ứng dụng báo lỗi 500 khi mở màn hình.,,
+NEW-028,Yêu cầu hỗ trợ,Mã yêu cầu 123456789012 đang chờ xử lý.,,
+NEW-029,Lỗi trình duyệt,Không mở được https://example.com trên trình duyệt.,,
+NEW-030,Lỗi giao diện,Khách hàng: không hiển thị nút xác nhận.,,
+NEW-031,OTP,Anh Phạm Minh Demo báo số 098 765 4321 chưa nhận mã.,PERSON; PHONE,Phạm Minh Demo; 098 765 4321
+NEW-032,Đăng nhập,Mật khẩu: Fake!2026; màn hình trắng.,PASSWORD,Fake!2026
+NEW-033,Kết nối,Header Authorization: Bearer fake-bearer-82 bị từ chối.,TOKEN,fake-bearer-82
+NEW-034,Hồ sơ,CCCD 000000000459 chưa cập nhật.,CCCD,000000000459
+NEW-035,Email,Không gửi được thư tới test84@example.com.,EMAIL,test84@example.com
+NEW-036,Máy chủ,Máy chủ demo-db-85 không phản hồi.,HOSTNAME,demo-db-85
+NEW-037,Giao dịch,STK: 000123456789; chưa nhận tiền.,BANK_ACCOUNT,000123456789
+NEW-038,Thẻ,Thẻ 0000 1111 2222 3333 bị khóa.,CARD_NUMBER,0000 1111 2222 3333
+NEW-039,Kết nối DB,IP 192.0.2.88 timeout.,IP_ADDRESS,192.0.2.88
+NEW-040,Lương,Nhân viên nhận 17 triệu đồng tiền lương nhưng bảng kê sai.,SALARY,17 triệu đồng
+NEW-041,API,API key = fake_key_90; lỗi 401.,API_KEY,fake_key_90
+NEW-042,Địa chỉ,"Địa chỉ: 91 phố Demo, Hà Nội; chưa cập nhật.",ADDRESS,"91 phố Demo, Hà Nội"
+NEW-043,Dự án,Không mở được tài liệu PROJECT-DEMO-X.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-044,Nghiệp vụ,Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-045,CSDL,Schema DEMO_SCHEMA_94 không tồn tại.,DATABASE,DEMO_SCHEMA_94
+NEW-046,Tài khoản,Username: demo_user95; không có quyền.,USERNAME,demo_user95
+NEW-047,Nhân sự,Mã nhân viên NV-DEMO-96 chưa đồng bộ.,EMPLOYEE_ID,NV-DEMO-96
+NEW-048,Dư nợ,Dư nợ: 12 triệu đồng; hiển thị sai.,FINANCIAL_AMOUNT,12 triệu đồng
+NEW-049,Portal,Không truy cập được https://portal.demo.internal/help.,INTERNAL_URL,https://portal.demo.internal/help
+NEW-050,Khóa,Secret key: fake-secret-99; cần kiểm tra.,SECRET_KEY,fake-secret-99
+NEW-051,Giao diện,Khách hàng: không thấy nút tiếp tục.,,
+NEW-052,Tra cứu,Mã ticket 123456789012 chưa có phản hồi.,,
+NEW-053,Hướng dẫn,Tham khảo https://example.com/help để kiểm tra.,,
+NEW-054,Hiệu năng,Ứng dụng phản hồi chậm sau khi cập nhật.,,
+NEW-055,Báo cáo,Không tải được báo cáo tổng hợp.,,
+NEW-056,OTP,Yêu cầu kiểm tra: Anh Phạm Minh Demo báo số 098 765 4346 chưa nhận mã.,PERSON; PHONE,Phạm Minh Demo; 098 765 4346
+NEW-057,Đăng nhập,Yêu cầu kiểm tra: Mật khẩu: Fake!2026; màn hình trắng.,PASSWORD,Fake!2026
+NEW-058,Kết nối,Yêu cầu kiểm tra: Header Authorization: Bearer fake-bearer-107 bị từ chối.,TOKEN,fake-bearer-107
+NEW-059,Hồ sơ,Yêu cầu kiểm tra: CCCD 000000000484 chưa cập nhật.,CCCD,000000000484
+NEW-060,Email,Yêu cầu kiểm tra: Không gửi được thư tới test109@example.com.,EMAIL,test109@example.com
+NEW-061,Máy chủ,Yêu cầu kiểm tra: Máy chủ demo-db-110 không phản hồi.,HOSTNAME,demo-db-110
+NEW-062,Giao dịch,Yêu cầu kiểm tra: STK: 000123456789; chưa nhận tiền.,BANK_ACCOUNT,000123456789
+NEW-063,Thẻ,Yêu cầu kiểm tra: Thẻ 0000 1111 2222 3333 bị khóa.,CARD_NUMBER,0000 1111 2222 3333
+NEW-064,Kết nối DB,Yêu cầu kiểm tra: IP 192.0.2.113 timeout.,IP_ADDRESS,192.0.2.113
+NEW-065,Lương,Yêu cầu kiểm tra: Nhân viên nhận 17 triệu đồng tiền lương nhưng bảng kê sai.,SALARY,17 triệu đồng
+NEW-066,API,Yêu cầu kiểm tra: API key = fake_key_115; lỗi 401.,API_KEY,fake_key_115
+NEW-067,Địa chỉ,"Yêu cầu kiểm tra: Địa chỉ: 116 phố Demo, Hà Nội; chưa cập nhật.",ADDRESS,"116 phố Demo, Hà Nội"
+NEW-068,Dự án,Yêu cầu kiểm tra: Không mở được tài liệu PROJECT-DEMO-X.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-069,Nghiệp vụ,Yêu cầu kiểm tra: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-070,CSDL,Yêu cầu kiểm tra: Schema DEMO_SCHEMA_119 không tồn tại.,DATABASE,DEMO_SCHEMA_119
+NEW-071,Tài khoản,Yêu cầu kiểm tra: Username: demo_user120; không có quyền.,USERNAME,demo_user120
+NEW-072,Nhân sự,Yêu cầu kiểm tra: Mã nhân viên NV-DEMO-121 chưa đồng bộ.,EMPLOYEE_ID,NV-DEMO-121
+NEW-073,Dư nợ,Yêu cầu kiểm tra: Dư nợ: 12 triệu đồng; hiển thị sai.,FINANCIAL_AMOUNT,12 triệu đồng
+NEW-074,Portal,Yêu cầu kiểm tra: Không truy cập được https://portal.demo.internal/help.,INTERNAL_URL,https://portal.demo.internal/help
+NEW-075,Khóa,Yêu cầu kiểm tra: Secret key: fake-secret-124; cần kiểm tra.,SECRET_KEY,fake-secret-124
+NEW-076,Giao diện,Yêu cầu kiểm tra: Khách hàng: không thấy nút tiếp tục.,,
+NEW-077,Tra cứu,Yêu cầu kiểm tra: Mã ticket 123456789012 chưa có phản hồi.,,
+NEW-078,Hướng dẫn,Yêu cầu kiểm tra: Tham khảo https://example.com/help để kiểm tra.,,
+NEW-079,Hiệu năng,Yêu cầu kiểm tra: Ứng dụng phản hồi chậm sau khi cập nhật.,,
+NEW-080,Báo cáo,Yêu cầu kiểm tra: Không tải được báo cáo tổng hợp.,,
+NEW-081,OTP,Bộ phận hỗ trợ ghi nhận: Anh Phạm Minh Demo báo số 098 765 4371 chưa nhận mã.,PERSON; PHONE,Phạm Minh Demo; 098 765 4371
+NEW-082,Đăng nhập,Bộ phận hỗ trợ ghi nhận: Mật khẩu: Fake!2026; màn hình trắng.,PASSWORD,Fake!2026
+NEW-083,Kết nối,Bộ phận hỗ trợ ghi nhận: Header Authorization: Bearer fake-bearer-132 bị từ chối.,TOKEN,fake-bearer-132
+NEW-084,Hồ sơ,Bộ phận hỗ trợ ghi nhận: CCCD 000000000509 chưa cập nhật.,CCCD,000000000509
+NEW-085,Email,Bộ phận hỗ trợ ghi nhận: Không gửi được thư tới test134@example.com.,EMAIL,test134@example.com
+NEW-086,Máy chủ,Bộ phận hỗ trợ ghi nhận: Máy chủ demo-db-135 không phản hồi.,HOSTNAME,demo-db-135
+NEW-087,Giao dịch,Bộ phận hỗ trợ ghi nhận: STK: 000123456789; chưa nhận tiền.,BANK_ACCOUNT,000123456789
+NEW-088,Thẻ,Bộ phận hỗ trợ ghi nhận: Thẻ 0000 1111 2222 3333 bị khóa.,CARD_NUMBER,0000 1111 2222 3333
+NEW-089,Kết nối DB,Bộ phận hỗ trợ ghi nhận: IP 192.0.2.138 timeout.,IP_ADDRESS,192.0.2.138
+NEW-090,Lương,Bộ phận hỗ trợ ghi nhận: Nhân viên nhận 17 triệu đồng tiền lương nhưng bảng kê sai.,SALARY,17 triệu đồng
+NEW-091,API,Bộ phận hỗ trợ ghi nhận: API key = fake_key_140; lỗi 401.,API_KEY,fake_key_140
+NEW-092,Địa chỉ,"Bộ phận hỗ trợ ghi nhận: Địa chỉ: 141 phố Demo, Hà Nội; chưa cập nhật.",ADDRESS,"141 phố Demo, Hà Nội"
+NEW-093,Dự án,Bộ phận hỗ trợ ghi nhận: Không mở được tài liệu PROJECT-DEMO-X.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-094,Nghiệp vụ,Bộ phận hỗ trợ ghi nhận: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-095,CSDL,Bộ phận hỗ trợ ghi nhận: Schema DEMO_SCHEMA_144 không tồn tại.,DATABASE,DEMO_SCHEMA_144
+NEW-096,Tài khoản,Bộ phận hỗ trợ ghi nhận: Username: demo_user145; không có quyền.,USERNAME,demo_user145
+NEW-097,Nhân sự,Bộ phận hỗ trợ ghi nhận: Mã nhân viên NV-DEMO-146 chưa đồng bộ.,EMPLOYEE_ID,NV-DEMO-146
+NEW-098,Dư nợ,Bộ phận hỗ trợ ghi nhận: Dư nợ: 12 triệu đồng; hiển thị sai.,FINANCIAL_AMOUNT,12 triệu đồng
+NEW-099,Portal,Bộ phận hỗ trợ ghi nhận: Không truy cập được https://portal.demo.internal/help.,INTERNAL_URL,https://portal.demo.internal/help
+NEW-100,Khóa,Bộ phận hỗ trợ ghi nhận: Secret key: fake-secret-149; cần kiểm tra.,SECRET_KEY,fake-secret-149
+NEW-101,Giao diện,Người dùng phản ánh: Yêu cầu kiểm tra: Khách hàng: không thấy nút tiếp tục.; đề nghị kiểm tra lại.,,
+NEW-102,Tra cứu,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Mã ticket 123456789012 chưa có phản hồi.; lỗi vẫn tái diễn.,,
+NEW-103,Hồ sơ,Qua kiểm tra ban đầu: CCCD 000000000103 chưa cập nhật.; đề nghị kiểm tra lại.,CCCD,000000000103
+NEW-104,Email,Người dùng phản ánh: Bộ phận hỗ trợ ghi nhận: Không gửi được thư tới test104@example.com.; vui lòng kiểm tra cấu hình.,EMAIL,test104@example.com
+NEW-105,Lương,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Nhân viên nhận 05 triệu đồng tiền lương nhưng bảng kê sai.; đề nghị kiểm tra lại.,SALARY,05 triệu đồng
+NEW-106,Lỗi HRM,Yêu cầu chuyển bộ phận kỹ thuật: Mã nhân viên: NV-DEMO-06; chưa đồng bộ.; lỗi vẫn tái diễn.,EMPLOYEE_ID,NV-DEMO-06
+NEW-107,Khóa,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Secret key: fake-secret-107; cần kiểm tra.; vui lòng kiểm tra cấu hình.,SECRET_KEY,fake-secret-107
+NEW-108,OTP,Nội dung yêu cầu bổ sung: Anh Phạm Minh Demo báo số 108 108 0108 chưa nhận mã.; lỗi vẫn tái diễn.,PERSON; PHONE,Phạm Minh Demo; 108 108 0108
+NEW-109,Dự án,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Không mở được tài liệu PROJECT-DEMO-X.; đề nghị kiểm tra lại.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-110,Lỗi phê duyệt,Nội dung yêu cầu bổ sung: Chính sách chưa công bố cho phép duyệt tự động khoản vay dưới 80 triệu nhưng hệ thống chưa áp dụng.; cần phản hồi cho bộ phận hỗ trợ.,BUSINESS_SECRET,duyệt tự động khoản vay dưới 80 triệu
+NEW-111,API,Qua kiểm tra ban đầu: API key = fake_key_11; lỗi 401.; lỗi vẫn tái diễn.,API_KEY,fake_key_11
+NEW-112,Portal,Người dùng phản ánh: Không truy cập được https://portal.demo.internal/help.; đề nghị kiểm tra lại.,INTERNAL_URL,https://portal.demo.internal/help
+NEW-113,Hồ sơ,Người dùng phản ánh: Yêu cầu kiểm tra: CCCD 000000000113 chưa cập nhật.; cần phản hồi cho bộ phận hỗ trợ.,CCCD,000000000113
+NEW-114,Khóa,Thông tin từ bộ phận hỗ trợ: Secret key: fake-secret-14; cần kiểm tra.; đề nghị kiểm tra lại.,SECRET_KEY,fake-secret-14
+NEW-115,Nghiệp vụ,Người dùng phản ánh: Yêu cầu kiểm tra: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; chưa xác định được nguyên nhân.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-116,Lỗi bảng lương,Thông tin từ bộ phận hỗ trợ: Lương của nhân viên là 16 triệu đồng nhưng hiển thị sai.; vui lòng kiểm tra cấu hình.,SALARY,16 triệu đồng
+NEW-117,Đăng nhập,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: Mật khẩu: Fake!0117; màn hình trắng.; đề nghị kiểm tra lại.,PASSWORD,Fake!0117
+NEW-118,Lỗi API,Yêu cầu chuyển bộ phận kỹ thuật: API Key=demo_key_18; phản hồi 401.; cần phản hồi cho bộ phận hỗ trợ.,API_KEY,demo_key_18
+NEW-119,Lỗi bảng lương,Yêu cầu chuyển bộ phận kỹ thuật: Lương của nhân viên là 19 triệu đồng nhưng hiển thị sai.; đề nghị kiểm tra lại.,SALARY,19 triệu đồng
+NEW-120,Tra cứu,Thông tin từ bộ phận hỗ trợ: Mã ticket 123456789012 chưa có phản hồi.; chưa xác định được nguyên nhân.,,
+NEW-121,Giao diện,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: Khách hàng: không thấy nút tiếp tục.; lỗi vẫn tái diễn.,,
+NEW-122,Giao diện,Khi kiểm tra trên môi trường thử nghiệm: Khách hàng: không thấy nút tiếp tục.; lỗi vẫn tái diễn.,,
+NEW-123,Lương,Người dùng phản ánh: Nhân viên nhận 23 triệu đồng tiền lương nhưng bảng kê sai.; vui lòng kiểm tra cấu hình.,SALARY,23 triệu đồng
+NEW-124,Nhân sự,Qua kiểm tra ban đầu: Bộ phận hỗ trợ ghi nhận: Mã nhân viên NV-DEMO-124 chưa đồng bộ.; vui lòng kiểm tra cấu hình.,EMPLOYEE_ID,NV-DEMO-124
+NEW-125,Giao dịch,Qua kiểm tra ban đầu: STK: 000123456125; chưa nhận tiền.; chưa xác định được nguyên nhân.,BANK_ACCOUNT,000123456125
+NEW-126,Hồ sơ,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: CCCD 000000000126 chưa cập nhật.; vui lòng kiểm tra cấu hình.,CCCD,000000000126
+NEW-127,Hồ sơ,Khi kiểm tra trên môi trường thử nghiệm: CCCD 000000000127 chưa cập nhật.; đề nghị kiểm tra lại.,CCCD,000000000127
+NEW-128,Email,Ca trực sáng ghi nhận: Không gửi được thư tới test28@example.com.; cần phản hồi cho bộ phận hỗ trợ.,EMAIL,test28@example.com
+NEW-129,Giao dịch,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: STK: 000123456129; chưa nhận tiền.; đề nghị kiểm tra lại.,BANK_ACCOUNT,000123456129
+NEW-130,Kết nối,Khi kiểm tra trên môi trường thử nghiệm: Header Authorization: Bearer fake-bearer-30 bị từ chối.; lỗi vẫn tái diễn.,TOKEN,fake-bearer-30
+NEW-131,Portal,Nhân viên trực tổng hợp: Bộ phận hỗ trợ ghi nhận: Không truy cập được https://portal.demo.internal/help.; chưa xác định được nguyên nhân.,INTERNAL_URL,https://portal.demo.internal/help
+NEW-132,Dư nợ,Nhân viên trực tổng hợp: Bộ phận hỗ trợ ghi nhận: Dư nợ: 32 triệu đồng; hiển thị sai.; lỗi vẫn tái diễn.,FINANCIAL_AMOUNT,32 triệu đồng
+NEW-133,Kết nối DB,Qua kiểm tra ban đầu: IP 133.3.3.33 timeout.; lỗi vẫn tái diễn.,IP_ADDRESS,133.3.3.33
+NEW-134,Giao dịch,Thông tin từ bộ phận hỗ trợ: Bộ phận hỗ trợ ghi nhận: STK: 000123456134; chưa nhận tiền.; vui lòng kiểm tra cấu hình.,BANK_ACCOUNT,000123456134
+NEW-135,Lương,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Nhân viên nhận 35 triệu đồng tiền lương nhưng bảng kê sai.; cần phản hồi cho bộ phận hỗ trợ.,SALARY,35 triệu đồng
+NEW-136,Hồ sơ,Qua kiểm tra ban đầu: CCCD 000000000136 chưa cập nhật.; vui lòng kiểm tra cấu hình.,CCCD,000000000136
+NEW-137,Portal,Người dùng phản ánh: Yêu cầu kiểm tra: Không truy cập được https://portal.demo.internal/help.; đề nghị kiểm tra lại.,INTERNAL_URL,https://portal.demo.internal/help
+NEW-138,Lỗi portal,Qua kiểm tra ban đầu: Không mở được https://portal.internal.example/login.; lỗi vẫn tái diễn.,INTERNAL_URL,https://portal.internal.example/login
+NEW-139,Lương,Người dùng phản ánh: Yêu cầu kiểm tra: Nhân viên nhận 39 triệu đồng tiền lương nhưng bảng kê sai.; chưa xác định được nguyên nhân.,SALARY,39 triệu đồng
+NEW-140,Tra cứu,Nhân viên trực tổng hợp: Mã ticket 123456789012 chưa có phản hồi.; vui lòng kiểm tra cấu hình.,,
+NEW-141,Lỗi giao diện,Ca trực sáng ghi nhận: Khách hàng: không hiển thị nút xác nhận.; đề nghị kiểm tra lại.,,
+NEW-142,Giao diện,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Khách hàng: không thấy nút tiếp tục.; cần phản hồi cho bộ phận hỗ trợ.,,
+NEW-143,Lỗi portal,Thông tin từ bộ phận hỗ trợ: Không mở được https://portal.internal.example/login.; chưa xác định được nguyên nhân.,INTERNAL_URL,https://portal.internal.example/login
+NEW-144,Lỗi phê duyệt,Nhân viên trực tổng hợp: Chính sách chưa công bố cho phép duyệt tự động khoản vay dưới 80 triệu nhưng hệ thống chưa áp dụng.; đề nghị kiểm tra lại.,BUSINESS_SECRET,duyệt tự động khoản vay dưới 80 triệu
+NEW-145,Kết nối DB,Qua kiểm tra ban đầu: IP 145.5.5.45 timeout.; vui lòng kiểm tra cấu hình.,IP_ADDRESS,145.5.5.45
+NEW-146,Lỗi database,Thông tin từ bộ phận hỗ trợ: Không truy vấn được schema LOAN_DEMO_PROD.; vui lòng kiểm tra cấu hình.,DATABASE,LOAN_DEMO_PROD
+NEW-147,Dự án,Yêu cầu chuyển bộ phận kỹ thuật: Bộ phận hỗ trợ ghi nhận: Không mở được tài liệu PROJECT-DEMO-X.; lỗi vẫn tái diễn.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-148,Kết nối,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Header Authorization: Bearer fake-bearer-148 bị từ chối.; vui lòng kiểm tra cấu hình.,TOKEN,fake-bearer-148
+NEW-149,Kết nối,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: Header Authorization: Bearer fake-bearer-149 bị từ chối.; vui lòng kiểm tra cấu hình.,TOKEN,fake-bearer-149
+NEW-150,Nhân sự,Nhân viên trực tổng hợp: Mã nhân viên NV-DEMO-50 chưa đồng bộ.; đề nghị kiểm tra lại.,EMPLOYEE_ID,NV-DEMO-50
+NEW-151,Lỗi portal,Khi kiểm tra trên môi trường thử nghiệm: Không mở được https://portal.internal.example/login.; cần phản hồi cho bộ phận hỗ trợ.,INTERNAL_URL,https://portal.internal.example/login
+NEW-152,Máy chủ,Ca trực sáng ghi nhận: Máy chủ demo-db-52 không phản hồi.; lỗi vẫn tái diễn.,HOSTNAME,demo-db-52
+NEW-153,Thẻ,Người dùng phản ánh: Bộ phận hỗ trợ ghi nhận: Thẻ 0153 0153 0153 0153 bị khóa.; đề nghị kiểm tra lại.,CARD_NUMBER,0153 0153 0153 0153
+NEW-154,Dư nợ,Người dùng phản ánh: Yêu cầu kiểm tra: Dư nợ: 54 triệu đồng; hiển thị sai.; vui lòng kiểm tra cấu hình.,FINANCIAL_AMOUNT,54 triệu đồng
+NEW-155,Lỗi liên hệ,Qua kiểm tra ban đầu: SĐT 155 155 0155 không cập nhật được.; chưa xác định được nguyên nhân.,PHONE,155 155 0155
+NEW-156,Máy chủ,Qua kiểm tra ban đầu: Bộ phận hỗ trợ ghi nhận: Máy chủ demo-db-156 không phản hồi.; cần phản hồi cho bộ phận hỗ trợ.,HOSTNAME,demo-db-156
+NEW-157,Kết nối,Nội dung yêu cầu bổ sung: Bộ phận hỗ trợ ghi nhận: Header Authorization: Bearer fake-bearer-157 bị từ chối.; lỗi vẫn tái diễn.,TOKEN,fake-bearer-157
+NEW-158,Email,Yêu cầu chuyển bộ phận kỹ thuật: Bộ phận hỗ trợ ghi nhận: Không gửi được thư tới test158@example.com.; cần phản hồi cho bộ phận hỗ trợ.,EMAIL,test158@example.com
+NEW-159,Giao dịch,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: STK: 000123456159; chưa nhận tiền.; chưa xác định được nguyên nhân.,BANK_ACCOUNT,000123456159
+NEW-160,Báo cáo,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Không tải được báo cáo tổng hợp.; đề nghị kiểm tra lại.,,
+NEW-161,Lỗi trình duyệt,Yêu cầu chuyển bộ phận kỹ thuật: Không mở được https://example.com trên trình duyệt.; đề nghị kiểm tra lại.,,
+NEW-162,Giao diện,Ca trực sáng ghi nhận: Khách hàng: không thấy nút tiếp tục.; vui lòng kiểm tra cấu hình.,,
+NEW-163,Máy chủ,Yêu cầu chuyển bộ phận kỹ thuật: Bộ phận hỗ trợ ghi nhận: Máy chủ demo-db-163 không phản hồi.; vui lòng kiểm tra cấu hình.,HOSTNAME,demo-db-163
+NEW-164,Hồ sơ,Ca trực sáng ghi nhận: CCCD 000000000164 chưa cập nhật.; đề nghị kiểm tra lại.,CCCD,000000000164
+NEW-165,Tài khoản,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: Username: demo_user165; không có quyền.; lỗi vẫn tái diễn.,USERNAME,demo_user165
+NEW-166,Tra soát thẻ,Ca trực sáng ghi nhận: Thẻ 0166 0166 0166 0166 bị từ chối.; cần phản hồi cho bộ phận hỗ trợ.,CARD_NUMBER,0166 0166 0166 0166
+NEW-167,Lỗi dữ liệu,Yêu cầu chuyển bộ phận kỹ thuật: Dư nợ: 67 triệu đồng; hiển thị sai.; cần phản hồi cho bộ phận hỗ trợ.,FINANCIAL_AMOUNT,67 triệu đồng
+NEW-168,Dư nợ,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: Dư nợ: 68 triệu đồng; hiển thị sai.; vui lòng kiểm tra cấu hình.,FINANCIAL_AMOUNT,68 triệu đồng
+NEW-169,Lỗi liên hệ,Nhân viên trực tổng hợp: SĐT 169 169 0169 không cập nhật được.; lỗi vẫn tái diễn.,PHONE,169 169 0169
+NEW-170,Tài khoản,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Username: demo_user170; không có quyền.; lỗi vẫn tái diễn.,USERNAME,demo_user170
+NEW-171,Lỗi máy chủ,Người dùng phản ánh: hostname: APP-DEMO-71; dịch vụ bị dừng.; chưa xác định được nguyên nhân.,HOSTNAME,APP-DEMO-71
+NEW-172,OTP,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Anh Phạm Minh Demo báo số 172 172 0172 chưa nhận mã.; chưa xác định được nguyên nhân.,PERSON; PHONE,Phạm Minh Demo; 172 172 0172
+NEW-173,CSDL,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Schema DEMO_SCHEMA_173 không tồn tại.; đề nghị kiểm tra lại.,DATABASE,DEMO_SCHEMA_173
+NEW-174,Tra soát,Nội dung yêu cầu bổ sung: STK: 1234567174; giao dịch đang treo.; cần phản hồi cho bộ phận hỗ trợ.,BANK_ACCOUNT,1234567174
+NEW-175,Lỗi database,Yêu cầu chuyển bộ phận kỹ thuật: Không truy vấn được schema LOAN_DEMO_PROD.; lỗi vẫn tái diễn.,DATABASE,LOAN_DEMO_PROD
+NEW-176,Lỗi giao dịch,Nhân viên trực tổng hợp: Số dư: 500176 VNĐ; số tài khoản: 9876543176.; lỗi vẫn tái diễn.,FINANCIAL_AMOUNT; BANK_ACCOUNT,500176 VNĐ; 9876543176
+NEW-177,Lương,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Nhân viên nhận 77 triệu đồng tiền lương nhưng bảng kê sai.; cần phản hồi cho bộ phận hỗ trợ.,SALARY,77 triệu đồng
+NEW-178,CSDL,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: Schema DEMO_SCHEMA_178 không tồn tại.; đề nghị kiểm tra lại.,DATABASE,DEMO_SCHEMA_178
+NEW-179,Địa chỉ,"Người dùng phản ánh: Yêu cầu kiểm tra: Địa chỉ: 179 phố Demo, Hà Nội; chưa cập nhật.; đề nghị kiểm tra lại.",ADDRESS,"179 phố Demo, Hà Nội"
+NEW-180,Giao diện,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Khách hàng: không thấy nút tiếp tục.; đề nghị kiểm tra lại.,,
+NEW-181,Báo cáo,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: Không tải được báo cáo tổng hợp.; lỗi vẫn tái diễn.,,
+NEW-182,Tra cứu,Nhân viên trực tổng hợp: Mã ticket 123456789012 chưa có phản hồi.; chưa xác định được nguyên nhân.,,
+NEW-183,Kết nối,Nội dung yêu cầu bổ sung: Header Authorization: Bearer fake-bearer-83 bị từ chối.; đề nghị kiểm tra lại.,TOKEN,fake-bearer-83
+NEW-184,Lỗi dự án,Nội dung yêu cầu bổ sung: Dự án mật: DEMO ORION; không mở được tài liệu.; đề nghị kiểm tra lại.,CONFIDENTIAL_PROJECT,DEMO ORION
+NEW-185,Email,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Không gửi được thư tới test185@example.com.; chưa xác định được nguyên nhân.,EMAIL,test185@example.com
+NEW-186,Địa chỉ,"Nội dung yêu cầu bổ sung: Địa chỉ: 86 phố Demo, Hà Nội; chưa cập nhật.; vui lòng kiểm tra cấu hình.",ADDRESS,"86 phố Demo, Hà Nội"
+NEW-187,Khóa,Nhân viên trực tổng hợp: Bộ phận hỗ trợ ghi nhận: Secret key: fake-secret-187; cần kiểm tra.; lỗi vẫn tái diễn.,SECRET_KEY,fake-secret-187
+NEW-188,Lỗi giao dịch,Thông tin từ bộ phận hỗ trợ: Số dư: 500188 VNĐ; số tài khoản: 9876543188.; lỗi vẫn tái diễn.,FINANCIAL_AMOUNT; BANK_ACCOUNT,500188 VNĐ; 9876543188
+NEW-189,Tra soát,Ca trực sáng ghi nhận: STK: 1234567189; giao dịch đang treo.; cần phản hồi cho bộ phận hỗ trợ.,BANK_ACCOUNT,1234567189
+NEW-190,Tra soát,Ca trực sáng ghi nhận: STK: 1234567190; giao dịch đang treo.; vui lòng kiểm tra cấu hình.,BANK_ACCOUNT,1234567190
+NEW-191,Nhân sự,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Mã nhân viên NV-DEMO-191 chưa đồng bộ.; đề nghị kiểm tra lại.,EMPLOYEE_ID,NV-DEMO-191
+NEW-192,OTP,Người dùng phản ánh: Bộ phận hỗ trợ ghi nhận: Anh Phạm Minh Demo báo số 192 192 0192 chưa nhận mã.; lỗi vẫn tái diễn.,PERSON; PHONE,Phạm Minh Demo; 192 192 0192
+NEW-193,Tra soát thẻ,Người dùng phản ánh: Thẻ 0193 0193 0193 0193 bị từ chối.; lỗi vẫn tái diễn.,CARD_NUMBER,0193 0193 0193 0193
+NEW-194,Giao dịch,Người dùng phản ánh: Yêu cầu kiểm tra: STK: 000123456194; chưa nhận tiền.; vui lòng kiểm tra cấu hình.,BANK_ACCOUNT,000123456194
+NEW-195,Giao dịch,Ca trực sáng ghi nhận: STK: 000123456195; chưa nhận tiền.; vui lòng kiểm tra cấu hình.,BANK_ACCOUNT,000123456195
+NEW-196,Lỗi bảng lương,Nội dung yêu cầu bổ sung: Lương của nhân viên là 96 triệu đồng nhưng hiển thị sai.; vui lòng kiểm tra cấu hình.,SALARY,96 triệu đồng
+NEW-197,Thẻ,Khi kiểm tra trên môi trường thử nghiệm: Bộ phận hỗ trợ ghi nhận: Thẻ 0197 0197 0197 0197 bị khóa.; cần phản hồi cho bộ phận hỗ trợ.,CARD_NUMBER,0197 0197 0197 0197
+NEW-198,Đăng nhập,Khi kiểm tra trên môi trường thử nghiệm: Mật khẩu: Fake!0198; màn hình trắng.; lỗi vẫn tái diễn.,PASSWORD,Fake!0198
+NEW-199,Kết nối DB,Nội dung yêu cầu bổ sung: IP 199.9.9.99 timeout.; lỗi vẫn tái diễn.,IP_ADDRESS,199.9.9.99
+NEW-200,Giao diện,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Khách hàng: không thấy nút tiếp tục.; chưa xác định được nguyên nhân.,,
+NEW-201,Giao diện,Người dùng phản ánh: Khách hàng: không thấy nút tiếp tục.; đề nghị kiểm tra lại.,,
+NEW-202,Hướng dẫn,Người dùng phản ánh: Tham khảo https://example.com/help để kiểm tra.; đề nghị kiểm tra lại.,,
+NEW-203,Hồ sơ,Yêu cầu chuyển bộ phận kỹ thuật: Bộ phận hỗ trợ ghi nhận: CCCD 000000000203 chưa cập nhật.; vui lòng kiểm tra cấu hình.,CCCD,000000000203
+NEW-204,Kết nối DB,Qua kiểm tra ban đầu: IP 204.4.4.04 timeout.; cần phản hồi cho bộ phận hỗ trợ.,IP_ADDRESS,204.4.4.04
+NEW-205,Tra soát thẻ,Yêu cầu chuyển bộ phận kỹ thuật: Thẻ 0205 0205 0205 0205 bị từ chối.; cần phản hồi cho bộ phận hỗ trợ.,CARD_NUMBER,0205 0205 0205 0205
+NEW-206,Địa chỉ,"Qua kiểm tra ban đầu: Địa chỉ: 06 phố Demo, Hà Nội; chưa cập nhật.; chưa xác định được nguyên nhân.",ADDRESS,"06 phố Demo, Hà Nội"
+NEW-207,Email,Thông tin từ bộ phận hỗ trợ: Bộ phận hỗ trợ ghi nhận: Không gửi được thư tới test207@example.com.; vui lòng kiểm tra cấu hình.,EMAIL,test207@example.com
+NEW-208,Portal,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: Không truy cập được https://portal.demo.internal/help.; vui lòng kiểm tra cấu hình.,INTERNAL_URL,https://portal.demo.internal/help
+NEW-209,Nghiệp vụ,Người dùng phản ánh: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; lỗi vẫn tái diễn.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-210,Kết nối DB,Người dùng phản ánh: IP 210.0.0.10 timeout.; đề nghị kiểm tra lại.,IP_ADDRESS,210.0.0.10
+NEW-211,Máy chủ,Qua kiểm tra ban đầu: Bộ phận hỗ trợ ghi nhận: Máy chủ demo-db-211 không phản hồi.; cần phản hồi cho bộ phận hỗ trợ.,HOSTNAME,demo-db-211
+NEW-212,Địa chỉ,"Yêu cầu chuyển bộ phận kỹ thuật: Địa chỉ: 12 phố Demo, Hà Nội; chưa cập nhật.; cần phản hồi cho bộ phận hỗ trợ.",ADDRESS,"12 phố Demo, Hà Nội"
+NEW-213,Đăng nhập,Thông tin từ bộ phận hỗ trợ: Mật khẩu: Fake!0213; màn hình trắng.; vui lòng kiểm tra cấu hình.,PASSWORD,Fake!0213
+NEW-214,Dư nợ,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Dư nợ: 14 triệu đồng; hiển thị sai.; đề nghị kiểm tra lại.,FINANCIAL_AMOUNT,14 triệu đồng
+NEW-215,Lỗi HRM,Nội dung yêu cầu bổ sung: Mã nhân viên: NV-DEMO-15; chưa đồng bộ.; cần phản hồi cho bộ phận hỗ trợ.,EMPLOYEE_ID,NV-DEMO-15
+NEW-216,Lỗi API,Ca trực sáng ghi nhận: API Key=demo_key_16; phản hồi 401.; cần phản hồi cho bộ phận hỗ trợ.,API_KEY,demo_key_16
+NEW-217,Lỗi liên hệ,Thông tin từ bộ phận hỗ trợ: SĐT 217 217 0217 không cập nhật được.; lỗi vẫn tái diễn.,PHONE,217 217 0217
+NEW-218,Địa chỉ,"Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Địa chỉ: 218 phố Demo, Hà Nội; chưa cập nhật.; vui lòng kiểm tra cấu hình.",ADDRESS,"218 phố Demo, Hà Nội"
+NEW-219,Không nhận OTP,Người dùng phản ánh: Khách hàng Trần Minh Demo dùng số 0912345219 nhưng chưa nhận OTP.; đề nghị kiểm tra lại.,PERSON; PHONE,Trần Minh Demo; 0912345219
+NEW-220,Báo cáo,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Không tải được báo cáo tổng hợp.; vui lòng kiểm tra cấu hình.,,
+NEW-221,Máy in lỗi,Khi kiểm tra trên môi trường thử nghiệm: Máy in tầng 2 bị kẹt giấy.; vui lòng kiểm tra cấu hình.,,
+NEW-222,Hiệu năng,Qua kiểm tra ban đầu: Ứng dụng phản hồi chậm sau khi cập nhật.; chưa xác định được nguyên nhân.,,
+NEW-223,Lỗi liên hệ,Ca trực sáng ghi nhận: SĐT 223 223 0223 không cập nhật được.; cần phản hồi cho bộ phận hỗ trợ.,PHONE,223 223 0223
+NEW-224,Đăng nhập,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Mật khẩu: Fake!0224; màn hình trắng.; cần phản hồi cho bộ phận hỗ trợ.,PASSWORD,Fake!0224
+NEW-225,Đăng nhập,Yêu cầu chuyển bộ phận kỹ thuật: Mật khẩu: Fake!0225; màn hình trắng.; đề nghị kiểm tra lại.,PASSWORD,Fake!0225
+NEW-226,OTP,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Anh Phạm Minh Demo báo số 226 226 0226 chưa nhận mã.; vui lòng kiểm tra cấu hình.,PERSON; PHONE,Phạm Minh Demo; 226 226 0226
+NEW-227,Lỗi quy tắc,Yêu cầu chuyển bộ phận kỹ thuật: Quy tắc nội bộ: Hạn mức demo 250 triệu; chưa cập nhật.; lỗi vẫn tái diễn.,BUSINESS_SECRET,Hạn mức demo 250 triệu
+NEW-228,Lỗi hồ sơ,"Nội dung yêu cầu bổ sung: Họ tên: Lê Minh Demo, nhờ kiểm tra lỗi đồng bộ.; đề nghị kiểm tra lại.",PERSON,Lê Minh Demo
+NEW-229,Lỗi hồ sơ,"Khi kiểm tra trên môi trường thử nghiệm: Họ tên: Lê Minh Demo, nhờ kiểm tra lỗi đồng bộ.; chưa xác định được nguyên nhân.",PERSON,Lê Minh Demo
+NEW-230,Giao dịch,Thông tin từ bộ phận hỗ trợ: STK: 000123456230; chưa nhận tiền.; lỗi vẫn tái diễn.,BANK_ACCOUNT,000123456230
+NEW-231,Lỗi database,Nội dung yêu cầu bổ sung: Không truy vấn được schema LOAN_DEMO_PROD.; đề nghị kiểm tra lại.,DATABASE,LOAN_DEMO_PROD
+NEW-232,Tài khoản,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: Username: demo_user232; không có quyền.; lỗi vẫn tái diễn.,USERNAME,demo_user232
+NEW-233,Nghiệp vụ,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; cần phản hồi cho bộ phận hỗ trợ.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-234,Email,Yêu cầu chuyển bộ phận kỹ thuật: Không gửi được thư tới test34@example.com.; đề nghị kiểm tra lại.,EMAIL,test34@example.com
+NEW-235,Khóa,Yêu cầu chuyển bộ phận kỹ thuật: Bộ phận hỗ trợ ghi nhận: Secret key: fake-secret-235; cần kiểm tra.; chưa xác định được nguyên nhân.,SECRET_KEY,fake-secret-235
+NEW-236,Dư nợ,Thông tin từ bộ phận hỗ trợ: Dư nợ: 36 triệu đồng; hiển thị sai.; đề nghị kiểm tra lại.,FINANCIAL_AMOUNT,36 triệu đồng
+NEW-237,API,Khi kiểm tra trên môi trường thử nghiệm: API key = fake_key_37; lỗi 401.; vui lòng kiểm tra cấu hình.,API_KEY,fake_key_37
+NEW-238,Giao dịch,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: STK: 000123456238; chưa nhận tiền.; đề nghị kiểm tra lại.,BANK_ACCOUNT,000123456238
+NEW-239,Lỗi portal,Thông tin từ bộ phận hỗ trợ: Không mở được https://portal.internal.example/login.; lỗi vẫn tái diễn.,INTERNAL_URL,https://portal.internal.example/login
+NEW-240,Báo cáo,Thông tin từ bộ phận hỗ trợ: Không tải được báo cáo tổng hợp.; đề nghị kiểm tra lại.,,
+NEW-241,Lỗi ứng dụng,Nội dung yêu cầu bổ sung: Ứng dụng báo lỗi 500 khi mở màn hình.; cần phản hồi cho bộ phận hỗ trợ.,,
+NEW-242,Tra cứu,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: Mã ticket 123456789012 chưa có phản hồi.; chưa xác định được nguyên nhân.,,
+NEW-243,Dự án,Người dùng phản ánh: Bộ phận hỗ trợ ghi nhận: Không mở được tài liệu PROJECT-DEMO-X.; chưa xác định được nguyên nhân.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-244,Kết nối DB,Yêu cầu chuyển bộ phận kỹ thuật: Bộ phận hỗ trợ ghi nhận: IP 244.4.4.244 timeout.; cần phản hồi cho bộ phận hỗ trợ.,IP_ADDRESS,244.4.4.244
+NEW-245,Lỗi API,Nội dung yêu cầu bổ sung: API Key=demo_key_45; phản hồi 401.; đề nghị kiểm tra lại.,API_KEY,demo_key_45
+NEW-246,Đăng nhập,Yêu cầu chuyển bộ phận kỹ thuật: Bộ phận hỗ trợ ghi nhận: Mật khẩu: Fake!0246; màn hình trắng.; cần phản hồi cho bộ phận hỗ trợ.,PASSWORD,Fake!0246
+NEW-247,API,Người dùng phản ánh: Yêu cầu kiểm tra: API key = fake_key_247; lỗi 401.; cần phản hồi cho bộ phận hỗ trợ.,API_KEY,fake_key_247
+NEW-248,CSDL,Khi kiểm tra trên môi trường thử nghiệm: Bộ phận hỗ trợ ghi nhận: Schema DEMO_SCHEMA_248 không tồn tại.; đề nghị kiểm tra lại.,DATABASE,DEMO_SCHEMA_248
+NEW-249,Nghiệp vụ,Thông tin từ bộ phận hỗ trợ: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; chưa xác định được nguyên nhân.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-250,Nhân sự,Nội dung yêu cầu bổ sung: Mã nhân viên NV-DEMO-50 chưa đồng bộ.; cần phản hồi cho bộ phận hỗ trợ.,EMPLOYEE_ID,NV-DEMO-50
+NEW-251,Máy chủ,Qua kiểm tra ban đầu: Bộ phận hỗ trợ ghi nhận: Máy chủ demo-db-251 không phản hồi.; lỗi vẫn tái diễn.,HOSTNAME,demo-db-251
+NEW-252,Kết nối DB,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: IP 252.2.2.252 timeout.; lỗi vẫn tái diễn.,IP_ADDRESS,252.2.2.252
+NEW-253,Nghiệp vụ,Thông tin từ bộ phận hỗ trợ: Bộ phận hỗ trợ ghi nhận: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; chưa xác định được nguyên nhân.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-254,Máy chủ,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: Máy chủ demo-db-254 không phản hồi.; cần phản hồi cho bộ phận hỗ trợ.,HOSTNAME,demo-db-254
+NEW-255,Địa chỉ,"Yêu cầu chuyển bộ phận kỹ thuật: Địa chỉ: 55 phố Demo, Hà Nội; chưa cập nhật.; chưa xác định được nguyên nhân.",ADDRESS,"55 phố Demo, Hà Nội"
+NEW-256,Lương,Khi kiểm tra trên môi trường thử nghiệm: Bộ phận hỗ trợ ghi nhận: Nhân viên nhận 56 triệu đồng tiền lương nhưng bảng kê sai.; chưa xác định được nguyên nhân.,SALARY,56 triệu đồng
+NEW-257,Địa chỉ,"Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Địa chỉ: 257 phố Demo, Hà Nội; chưa cập nhật.; lỗi vẫn tái diễn.",ADDRESS,"257 phố Demo, Hà Nội"
+NEW-258,OTP,Nhân viên trực tổng hợp: Bộ phận hỗ trợ ghi nhận: Anh Phạm Minh Demo báo số 258 258 0258 chưa nhận mã.; lỗi vẫn tái diễn.,PERSON; PHONE,Phạm Minh Demo; 258 258 0258
+NEW-259,Khóa,Người dùng phản ánh: Bộ phận hỗ trợ ghi nhận: Secret key: fake-secret-259; cần kiểm tra.; cần phản hồi cho bộ phận hỗ trợ.,SECRET_KEY,fake-secret-259
+NEW-260,Hiệu năng,Khi kiểm tra trên môi trường thử nghiệm: Ứng dụng phản hồi chậm sau khi cập nhật.; đề nghị kiểm tra lại.,,
+NEW-261,Hiệu năng,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: Ứng dụng phản hồi chậm sau khi cập nhật.; cần phản hồi cho bộ phận hỗ trợ.,,
+NEW-262,Lỗi trình duyệt,Yêu cầu chuyển bộ phận kỹ thuật: Không mở được https://example.com trên trình duyệt.; lỗi vẫn tái diễn.,,
+NEW-263,Lỗi mail,Ca trực sáng ghi nhận: Gửi đến demo@example.com bị trả lại.; lỗi vẫn tái diễn.,EMAIL,demo@example.com
+NEW-264,Tài khoản,Người dùng phản ánh: Yêu cầu kiểm tra: Username: demo_user264; không có quyền.; chưa xác định được nguyên nhân.,USERNAME,demo_user264
+NEW-265,Kết nối DB,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: IP 265.5.5.265 timeout.; chưa xác định được nguyên nhân.,IP_ADDRESS,265.5.5.265
+NEW-266,Portal,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Không truy cập được https://portal.demo.internal/help.; lỗi vẫn tái diễn.,INTERNAL_URL,https://portal.demo.internal/help
+NEW-267,Lỗi cấu hình,Ca trực sáng ghi nhận: Secret Key: demo_secret_67; không hợp lệ.; đề nghị kiểm tra lại.,SECRET_KEY,demo_secret_67
+NEW-268,Lương,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: Nhân viên nhận 68 triệu đồng tiền lương nhưng bảng kê sai.; lỗi vẫn tái diễn.,SALARY,68 triệu đồng
+NEW-269,Đăng nhập,Nhân viên trực tổng hợp: Bộ phận hỗ trợ ghi nhận: Mật khẩu: Fake!0269; màn hình trắng.; đề nghị kiểm tra lại.,PASSWORD,Fake!0269
+NEW-270,Giao dịch,Yêu cầu chuyển bộ phận kỹ thuật: Bộ phận hỗ trợ ghi nhận: STK: 000123456270; chưa nhận tiền.; đề nghị kiểm tra lại.,BANK_ACCOUNT,000123456270
+NEW-271,Nghiệp vụ,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; chưa xác định được nguyên nhân.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-272,Kết nối,Khi kiểm tra trên môi trường thử nghiệm: Bộ phận hỗ trợ ghi nhận: Header Authorization: Bearer fake-bearer-272 bị từ chối.; chưa xác định được nguyên nhân.,TOKEN,fake-bearer-272
+NEW-273,Nghiệp vụ,Nội dung yêu cầu bổ sung: Bộ phận hỗ trợ ghi nhận: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; vui lòng kiểm tra cấu hình.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-274,Dự án,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Không mở được tài liệu PROJECT-DEMO-X.; chưa xác định được nguyên nhân.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-275,Dự án,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Không mở được tài liệu PROJECT-DEMO-X.; lỗi vẫn tái diễn.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-276,Nhân sự,Thông tin từ bộ phận hỗ trợ: Bộ phận hỗ trợ ghi nhận: Mã nhân viên NV-DEMO-276 chưa đồng bộ.; vui lòng kiểm tra cấu hình.,EMPLOYEE_ID,NV-DEMO-276
+NEW-277,Dư nợ,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: Dư nợ: 77 triệu đồng; hiển thị sai.; cần phản hồi cho bộ phận hỗ trợ.,FINANCIAL_AMOUNT,77 triệu đồng
+NEW-278,Địa chỉ,"Người dùng phản ánh: Yêu cầu kiểm tra: Địa chỉ: 278 phố Demo, Hà Nội; chưa cập nhật.; cần phản hồi cho bộ phận hỗ trợ.",ADDRESS,"278 phố Demo, Hà Nội"
+NEW-279,Máy chủ,Thông tin từ bộ phận hỗ trợ: Máy chủ demo-db-79 không phản hồi.; cần phản hồi cho bộ phận hỗ trợ.,HOSTNAME,demo-db-79
+NEW-280,Giao diện,Người dùng phản ánh: Khách hàng: không thấy nút tiếp tục.; lỗi vẫn tái diễn.,,
+NEW-281,Yêu cầu hỗ trợ,Yêu cầu chuyển bộ phận kỹ thuật: Mã yêu cầu 123456789012 đang chờ xử lý.; chưa xác định được nguyên nhân.,,
+NEW-282,Tra cứu,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Mã ticket 123456789012 chưa có phản hồi.; lỗi vẫn tái diễn.,,
+NEW-283,Tra soát thẻ,Nội dung yêu cầu bổ sung: Thẻ 0283 0283 0283 0283 bị từ chối.; chưa xác định được nguyên nhân.,CARD_NUMBER,0283 0283 0283 0283
+NEW-284,Dư nợ,Nhân viên trực tổng hợp: Dư nợ: 84 triệu đồng; hiển thị sai.; chưa xác định được nguyên nhân.,FINANCIAL_AMOUNT,84 triệu đồng
+NEW-285,Tra soát,Yêu cầu chuyển bộ phận kỹ thuật: STK: 1234567285; giao dịch đang treo.; chưa xác định được nguyên nhân.,BANK_ACCOUNT,1234567285
+NEW-286,Email,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Không gửi được thư tới test286@example.com.; vui lòng kiểm tra cấu hình.,EMAIL,test286@example.com
+NEW-287,Hồ sơ,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: CCCD 000000000287 chưa cập nhật.; đề nghị kiểm tra lại.,CCCD,000000000287
+NEW-288,OTP,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Anh Phạm Minh Demo báo số 288 288 0288 chưa nhận mã.; chưa xác định được nguyên nhân.,PERSON; PHONE,Phạm Minh Demo; 288 288 0288
+NEW-289,Kết nối DB,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: IP 289.9.9.289 timeout.; chưa xác định được nguyên nhân.,IP_ADDRESS,289.9.9.289
+NEW-290,Hồ sơ,Thông tin từ bộ phận hỗ trợ: CCCD 000000000290 chưa cập nhật.; chưa xác định được nguyên nhân.,CCCD,000000000290
+NEW-291,Dư nợ,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Dư nợ: 91 triệu đồng; hiển thị sai.; chưa xác định được nguyên nhân.,FINANCIAL_AMOUNT,91 triệu đồng
+NEW-292,Portal,Nội dung yêu cầu bổ sung: Không truy cập được https://portal.demo.internal/help.; lỗi vẫn tái diễn.,INTERNAL_URL,https://portal.demo.internal/help
+NEW-293,CSDL,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Schema DEMO_SCHEMA_293 không tồn tại.; vui lòng kiểm tra cấu hình.,DATABASE,DEMO_SCHEMA_293
+NEW-294,Hồ sơ,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: CCCD 000000000294 chưa cập nhật.; chưa xác định được nguyên nhân.,CCCD,000000000294
+NEW-295,API,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: API key = fake_key_295; lỗi 401.; đề nghị kiểm tra lại.,API_KEY,fake_key_295
+NEW-296,Dư nợ,Nội dung yêu cầu bổ sung: Bộ phận hỗ trợ ghi nhận: Dư nợ: 96 triệu đồng; hiển thị sai.; lỗi vẫn tái diễn.,FINANCIAL_AMOUNT,96 triệu đồng
+NEW-297,CSDL,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Schema DEMO_SCHEMA_297 không tồn tại.; đề nghị kiểm tra lại.,DATABASE,DEMO_SCHEMA_297
+NEW-298,Kết nối DB,Nội dung yêu cầu bổ sung: IP 298.8.8.98 timeout.; cần phản hồi cho bộ phận hỗ trợ.,IP_ADDRESS,298.8.8.98
+NEW-299,Kết nối,Nhân viên trực tổng hợp: Header Authorization: Bearer fake-bearer-99 bị từ chối.; cần phản hồi cho bộ phận hỗ trợ.,TOKEN,fake-bearer-99
+NEW-300,Giao diện,Nội dung yêu cầu bổ sung: Khách hàng: không thấy nút tiếp tục.; cần phản hồi cho bộ phận hỗ trợ.,,
+NEW-301,Hướng dẫn,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Tham khảo https://example.com/help để kiểm tra.; cần phản hồi cho bộ phận hỗ trợ.,,
+NEW-302,Hiệu năng,Người dùng phản ánh: Yêu cầu kiểm tra: Ứng dụng phản hồi chậm sau khi cập nhật.; chưa xác định được nguyên nhân.,,
+NEW-303,Lỗi hồ sơ,Ca trực sáng ghi nhận: CCCD 000000000303 không đồng bộ.; cần phản hồi cho bộ phận hỗ trợ.,CCCD,000000000303
+NEW-304,Hồ sơ,Người dùng phản ánh: CCCD 000000000304 chưa cập nhật.; đề nghị kiểm tra lại.,CCCD,000000000304
+NEW-305,Lỗi mail,Yêu cầu chuyển bộ phận kỹ thuật: Gửi đến demo@example.com bị trả lại.; lỗi vẫn tái diễn.,EMAIL,demo@example.com
+NEW-306,Lỗi hồ sơ,Qua kiểm tra ban đầu: CCCD 000000000306 không đồng bộ.; lỗi vẫn tái diễn.,CCCD,000000000306
+NEW-307,Lỗi liên hệ,Nhân viên trực tổng hợp: SĐT 307 307 0307 không cập nhật được.; đề nghị kiểm tra lại.,PHONE,307 307 0307
+NEW-308,Thẻ,Yêu cầu chuyển bộ phận kỹ thuật: Bộ phận hỗ trợ ghi nhận: Thẻ 0308 0308 0308 0308 bị khóa.; chưa xác định được nguyên nhân.,CARD_NUMBER,0308 0308 0308 0308
+NEW-309,Thẻ,Khi kiểm tra trên môi trường thử nghiệm: Thẻ 0309 0309 0309 0309 bị khóa.; lỗi vẫn tái diễn.,CARD_NUMBER,0309 0309 0309 0309
+NEW-310,Dự án,Người dùng phản ánh: Bộ phận hỗ trợ ghi nhận: Không mở được tài liệu PROJECT-DEMO-X.; lỗi vẫn tái diễn.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-311,CSDL,Người dùng phản ánh: Schema DEMO_SCHEMA_11 không tồn tại.; vui lòng kiểm tra cấu hình.,DATABASE,DEMO_SCHEMA_11
+NEW-312,Lỗi mail,Thông tin từ bộ phận hỗ trợ: Gửi đến demo@example.com bị trả lại.; vui lòng kiểm tra cấu hình.,EMAIL,demo@example.com
+NEW-313,Hồ sơ,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: CCCD 000000000313 chưa cập nhật.; lỗi vẫn tái diễn.,CCCD,000000000313
+NEW-314,Lỗi dữ liệu,Yêu cầu chuyển bộ phận kỹ thuật: Dư nợ: 14 triệu đồng; hiển thị sai.; đề nghị kiểm tra lại.,FINANCIAL_AMOUNT,14 triệu đồng
+NEW-315,Nghiệp vụ,Người dùng phản ánh: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; vui lòng kiểm tra cấu hình.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-316,Lỗi API,Khi kiểm tra trên môi trường thử nghiệm: API Key=demo_key_16; phản hồi 401.; vui lòng kiểm tra cấu hình.,API_KEY,demo_key_16
+NEW-317,Lương,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: Nhân viên nhận 17 triệu đồng tiền lương nhưng bảng kê sai.; đề nghị kiểm tra lại.,SALARY,17 triệu đồng
+NEW-318,Khóa,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: Secret key: fake-secret-318; cần kiểm tra.; đề nghị kiểm tra lại.,SECRET_KEY,fake-secret-318
+NEW-319,Kết nối DB,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: IP 319.9.9.319 timeout.; đề nghị kiểm tra lại.,IP_ADDRESS,319.9.9.319
+NEW-320,Tra cứu,Khi kiểm tra trên môi trường thử nghiệm: Mã ticket 123456789012 chưa có phản hồi.; chưa xác định được nguyên nhân.,,
+NEW-321,Tra cứu,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Mã ticket 123456789012 chưa có phản hồi.; chưa xác định được nguyên nhân.,,
+NEW-322,Yêu cầu hỗ trợ,Thông tin từ bộ phận hỗ trợ: Mã yêu cầu 123456789012 đang chờ xử lý.; vui lòng kiểm tra cấu hình.,,
+NEW-323,Hồ sơ,Nhân viên trực tổng hợp: Bộ phận hỗ trợ ghi nhận: CCCD 000000000323 chưa cập nhật.; chưa xác định được nguyên nhân.,CCCD,000000000323
+NEW-324,API,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: API key = fake_key_324; lỗi 401.; cần phản hồi cho bộ phận hỗ trợ.,API_KEY,fake_key_324
+NEW-325,Giao dịch,Người dùng phản ánh: STK: 000123456325; chưa nhận tiền.; cần phản hồi cho bộ phận hỗ trợ.,BANK_ACCOUNT,000123456325
+NEW-326,Dự án,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: Không mở được tài liệu PROJECT-DEMO-X.; chưa xác định được nguyên nhân.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-327,Thẻ,Nội dung yêu cầu bổ sung: Bộ phận hỗ trợ ghi nhận: Thẻ 0327 0327 0327 0327 bị khóa.; cần phản hồi cho bộ phận hỗ trợ.,CARD_NUMBER,0327 0327 0327 0327
+NEW-328,Lỗi mail,Nhân viên trực tổng hợp: Gửi đến demo@example.com bị trả lại.; cần phản hồi cho bộ phận hỗ trợ.,EMAIL,demo@example.com
+NEW-329,Lỗi truy cập,"Nhân viên trực tổng hợp: Tài khoản svc_demo bị khóa, IP 329.329.9.29.; lỗi vẫn tái diễn.",USERNAME; IP_ADDRESS,svc_demo; 329.329.9.29
+NEW-330,OTP,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Anh Phạm Minh Demo báo số 330 330 0330 chưa nhận mã.; cần phản hồi cho bộ phận hỗ trợ.,PERSON; PHONE,Phạm Minh Demo; 330 330 0330
+NEW-331,API,Thông tin từ bộ phận hỗ trợ: API key = fake_key_31; lỗi 401.; vui lòng kiểm tra cấu hình.,API_KEY,fake_key_31
+NEW-332,Không nhận OTP,Yêu cầu chuyển bộ phận kỹ thuật: Khách hàng Trần Minh Demo dùng số 0912345332 nhưng chưa nhận OTP.; đề nghị kiểm tra lại.,PERSON; PHONE,Trần Minh Demo; 0912345332
+NEW-333,Máy chủ,Nội dung yêu cầu bổ sung: Máy chủ demo-db-33 không phản hồi.; chưa xác định được nguyên nhân.,HOSTNAME,demo-db-33
+NEW-334,Giao dịch,Yêu cầu chuyển bộ phận kỹ thuật: Bộ phận hỗ trợ ghi nhận: STK: 000123456334; chưa nhận tiền.; chưa xác định được nguyên nhân.,BANK_ACCOUNT,000123456334
+NEW-335,Dư nợ,Nhân viên trực tổng hợp: Bộ phận hỗ trợ ghi nhận: Dư nợ: 35 triệu đồng; hiển thị sai.; chưa xác định được nguyên nhân.,FINANCIAL_AMOUNT,35 triệu đồng
+NEW-336,Lỗi hồ sơ,Người dùng phản ánh: CCCD 000000000336 không đồng bộ.; cần phản hồi cho bộ phận hỗ trợ.,CCCD,000000000336
+NEW-337,Hồ sơ,Nội dung yêu cầu bổ sung: CCCD 000000000337 chưa cập nhật.; lỗi vẫn tái diễn.,CCCD,000000000337
+NEW-338,CSDL,Khi kiểm tra trên môi trường thử nghiệm: Schema DEMO_SCHEMA_38 không tồn tại.; chưa xác định được nguyên nhân.,DATABASE,DEMO_SCHEMA_38
+NEW-339,Máy chủ,Khi kiểm tra trên môi trường thử nghiệm: Bộ phận hỗ trợ ghi nhận: Máy chủ demo-db-339 không phản hồi.; chưa xác định được nguyên nhân.,HOSTNAME,demo-db-339
+NEW-340,Tra cứu,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: Mã ticket 123456789012 chưa có phản hồi.; cần phản hồi cho bộ phận hỗ trợ.,,
+NEW-341,Tra cứu,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Mã ticket 123456789012 chưa có phản hồi.; cần phản hồi cho bộ phận hỗ trợ.,,
+NEW-342,Lỗi giao diện,Thông tin từ bộ phận hỗ trợ: Khách hàng: không hiển thị nút xác nhận.; lỗi vẫn tái diễn.,,
+NEW-343,Lỗi thông tin,"Yêu cầu chuyển bộ phận kỹ thuật: Địa chỉ: 43 đường Demo, Hà Nội; không lưu được.; cần phản hồi cho bộ phận hỗ trợ.",ADDRESS,"43 đường Demo, Hà Nội"
+NEW-344,Lỗi thông tin,"Qua kiểm tra ban đầu: Địa chỉ: 44 đường Demo, Hà Nội; không lưu được.; lỗi vẫn tái diễn.",ADDRESS,"44 đường Demo, Hà Nội"
+NEW-345,Kết nối,Nhân viên trực tổng hợp: Header Authorization: Bearer fake-bearer-45 bị từ chối.; cần phản hồi cho bộ phận hỗ trợ.,TOKEN,fake-bearer-45
+NEW-346,API,Thông tin từ bộ phận hỗ trợ: Bộ phận hỗ trợ ghi nhận: API key = fake_key_346; lỗi 401.; đề nghị kiểm tra lại.,API_KEY,fake_key_346
+NEW-347,Lỗi giao dịch,Thông tin từ bộ phận hỗ trợ: Số dư: 500347 VNĐ; số tài khoản: 9876543347.; lỗi vẫn tái diễn.,FINANCIAL_AMOUNT; BANK_ACCOUNT,500347 VNĐ; 9876543347
+NEW-348,Đăng nhập,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Mật khẩu: Fake!0348; màn hình trắng.; cần phản hồi cho bộ phận hỗ trợ.,PASSWORD,Fake!0348
+NEW-349,Không nhận OTP,Qua kiểm tra ban đầu: Khách hàng Trần Minh Demo dùng số 0912345349 nhưng chưa nhận OTP.; cần phản hồi cho bộ phận hỗ trợ.,PERSON; PHONE,Trần Minh Demo; 0912345349
+NEW-350,Lỗi API,Ca trực sáng ghi nhận: API Key=demo_key_50; phản hồi 401.; vui lòng kiểm tra cấu hình.,API_KEY,demo_key_50
+NEW-351,Dự án,Qua kiểm tra ban đầu: Không mở được tài liệu PROJECT-DEMO-X.; chưa xác định được nguyên nhân.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-352,Lỗi database,Ca trực sáng ghi nhận: Không truy vấn được schema LOAN_DEMO_PROD.; vui lòng kiểm tra cấu hình.,DATABASE,LOAN_DEMO_PROD
+NEW-353,Địa chỉ,"Nhân viên trực tổng hợp: Địa chỉ: 53 phố Demo, Hà Nội; chưa cập nhật.; chưa xác định được nguyên nhân.",ADDRESS,"53 phố Demo, Hà Nội"
+NEW-354,Địa chỉ,"Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: Địa chỉ: 354 phố Demo, Hà Nội; chưa cập nhật.; lỗi vẫn tái diễn.",ADDRESS,"354 phố Demo, Hà Nội"
+NEW-355,Lỗi API đối tác,Thông tin từ bộ phận hỗ trợ: Header Authorization: Bearer demo-token-abc trả về 403.; chưa xác định được nguyên nhân.,TOKEN,demo-token-abc
+NEW-356,Lỗi portal,Người dùng phản ánh: Không mở được https://portal.internal.example/login.; chưa xác định được nguyên nhân.,INTERNAL_URL,https://portal.internal.example/login
+NEW-357,Dư nợ,Người dùng phản ánh: Yêu cầu kiểm tra: Dư nợ: 57 triệu đồng; hiển thị sai.; vui lòng kiểm tra cấu hình.,FINANCIAL_AMOUNT,57 triệu đồng
+NEW-358,Tài khoản,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: Username: demo_user358; không có quyền.; lỗi vẫn tái diễn.,USERNAME,demo_user358
+NEW-359,Lỗi quy tắc,Thông tin từ bộ phận hỗ trợ: Quy tắc nội bộ: Hạn mức demo 250 triệu; chưa cập nhật.; đề nghị kiểm tra lại.,BUSINESS_SECRET,Hạn mức demo 250 triệu
+NEW-360,Lỗi trình duyệt,Người dùng phản ánh: Không mở được https://example.com trên trình duyệt.; vui lòng kiểm tra cấu hình.,,
+NEW-361,Hướng dẫn,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Tham khảo https://example.com/help để kiểm tra.; vui lòng kiểm tra cấu hình.,,
+NEW-362,Báo cáo,Yêu cầu chuyển bộ phận kỹ thuật: Không tải được báo cáo tổng hợp.; vui lòng kiểm tra cấu hình.,,
+NEW-363,Hồ sơ,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: CCCD 000000000363 chưa cập nhật.; chưa xác định được nguyên nhân.,CCCD,000000000363
+NEW-364,Nghiệp vụ,Nội dung yêu cầu bổ sung: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; cần phản hồi cho bộ phận hỗ trợ.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-365,Thẻ,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: Thẻ 0365 0365 0365 0365 bị khóa.; vui lòng kiểm tra cấu hình.,CARD_NUMBER,0365 0365 0365 0365
+NEW-366,Lỗi máy chủ,Yêu cầu chuyển bộ phận kỹ thuật: hostname: APP-DEMO-66; dịch vụ bị dừng.; lỗi vẫn tái diễn.,HOSTNAME,APP-DEMO-66
+NEW-367,Kết nối DB,Người dùng phản ánh: IP 367.7.7.67 timeout.; lỗi vẫn tái diễn.,IP_ADDRESS,367.7.7.67
+NEW-368,Máy chủ,Qua kiểm tra ban đầu: Máy chủ demo-db-68 không phản hồi.; vui lòng kiểm tra cấu hình.,HOSTNAME,demo-db-68
+NEW-369,Lỗi dữ liệu,Qua kiểm tra ban đầu: Dư nợ: 69 triệu đồng; hiển thị sai.; đề nghị kiểm tra lại.,FINANCIAL_AMOUNT,69 triệu đồng
+NEW-370,Thẻ,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Thẻ 0370 0370 0370 0370 bị khóa.; vui lòng kiểm tra cấu hình.,CARD_NUMBER,0370 0370 0370 0370
+NEW-371,Tài khoản,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Username: demo_user371; không có quyền.; đề nghị kiểm tra lại.,USERNAME,demo_user371
+NEW-372,Email,Thông tin từ bộ phận hỗ trợ: Không gửi được thư tới test72@example.com.; cần phản hồi cho bộ phận hỗ trợ.,EMAIL,test72@example.com
+NEW-373,Nghiệp vụ,Người dùng phản ánh: Yêu cầu kiểm tra: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; lỗi vẫn tái diễn.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-374,Kết nối DB,Yêu cầu chuyển bộ phận kỹ thuật: IP 374.4.4.74 timeout.; chưa xác định được nguyên nhân.,IP_ADDRESS,374.4.4.74
+NEW-375,Lỗi portal,Yêu cầu chuyển bộ phận kỹ thuật: Không mở được https://portal.internal.example/login.; lỗi vẫn tái diễn.,INTERNAL_URL,https://portal.internal.example/login
+NEW-376,Lương,Qua kiểm tra ban đầu: Nhân viên nhận 76 triệu đồng tiền lương nhưng bảng kê sai.; đề nghị kiểm tra lại.,SALARY,76 triệu đồng
+NEW-377,Tra soát,Qua kiểm tra ban đầu: STK: 1234567377; giao dịch đang treo.; cần phản hồi cho bộ phận hỗ trợ.,BANK_ACCOUNT,1234567377
+NEW-378,Địa chỉ,"Thông tin từ bộ phận hỗ trợ: Bộ phận hỗ trợ ghi nhận: Địa chỉ: 378 phố Demo, Hà Nội; chưa cập nhật.; chưa xác định được nguyên nhân.",ADDRESS,"378 phố Demo, Hà Nội"
+NEW-379,Lỗi thông tin,"Nhân viên trực tổng hợp: Địa chỉ: 79 đường Demo, Hà Nội; không lưu được.; cần phản hồi cho bộ phận hỗ trợ.",ADDRESS,"79 đường Demo, Hà Nội"
+NEW-380,Tra cứu,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Mã ticket 123456789012 chưa có phản hồi.; cần phản hồi cho bộ phận hỗ trợ.,,
+NEW-381,Hiệu năng,Nhân viên trực tổng hợp: Ứng dụng phản hồi chậm sau khi cập nhật.; chưa xác định được nguyên nhân.,,
+NEW-382,Lỗi ứng dụng,Ca trực sáng ghi nhận: Ứng dụng báo lỗi 500 khi mở màn hình.; chưa xác định được nguyên nhân.,,
+NEW-383,Nhân sự,Thông tin từ bộ phận hỗ trợ: Mã nhân viên NV-DEMO-83 chưa đồng bộ.; đề nghị kiểm tra lại.,EMPLOYEE_ID,NV-DEMO-83
+NEW-384,Lỗi HRM,Yêu cầu chuyển bộ phận kỹ thuật: Mã nhân viên: NV-DEMO-84; chưa đồng bộ.; vui lòng kiểm tra cấu hình.,EMPLOYEE_ID,NV-DEMO-84
+NEW-385,API,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: API key = fake_key_385; lỗi 401.; cần phản hồi cho bộ phận hỗ trợ.,API_KEY,fake_key_385
+NEW-386,Kết nối DB,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: IP 386.6.6.386 timeout.; lỗi vẫn tái diễn.,IP_ADDRESS,386.6.6.386
+NEW-387,Tài khoản,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Username: demo_user387; không có quyền.; cần phản hồi cho bộ phận hỗ trợ.,USERNAME,demo_user387
+NEW-388,Lỗi truy cập,"Nội dung yêu cầu bổ sung: Tài khoản svc_demo bị khóa, IP 388.388.8.88.; chưa xác định được nguyên nhân.",USERNAME; IP_ADDRESS,svc_demo; 388.388.8.88
+NEW-389,Lỗi HRM,Nhân viên trực tổng hợp: Mã nhân viên: NV-DEMO-89; chưa đồng bộ.; cần phản hồi cho bộ phận hỗ trợ.,EMPLOYEE_ID,NV-DEMO-89
+NEW-390,Thẻ,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: Thẻ 0390 0390 0390 0390 bị khóa.; cần phản hồi cho bộ phận hỗ trợ.,CARD_NUMBER,0390 0390 0390 0390
+NEW-391,Lỗi database,Qua kiểm tra ban đầu: Không truy vấn được schema LOAN_DEMO_PROD.; cần phản hồi cho bộ phận hỗ trợ.,DATABASE,LOAN_DEMO_PROD
+NEW-392,Thẻ,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Thẻ 0392 0392 0392 0392 bị khóa.; cần phản hồi cho bộ phận hỗ trợ.,CARD_NUMBER,0392 0392 0392 0392
+NEW-393,Khóa,Nội dung yêu cầu bổ sung: Bộ phận hỗ trợ ghi nhận: Secret key: fake-secret-393; cần kiểm tra.; vui lòng kiểm tra cấu hình.,SECRET_KEY,fake-secret-393
+NEW-394,Mất kết nối,Nhân viên trực tổng hợp: Không ping được 94.94.94.94 từ máy trạm.; đề nghị kiểm tra lại.,IP_ADDRESS,94.94.94.94
+NEW-395,Tài khoản,Thông tin từ bộ phận hỗ trợ: Username: demo_user95; không có quyền.; cần phản hồi cho bộ phận hỗ trợ.,USERNAME,demo_user95
+NEW-396,Lỗi portal,Nội dung yêu cầu bổ sung: Không mở được https://portal.internal.example/login.; vui lòng kiểm tra cấu hình.,INTERNAL_URL,https://portal.internal.example/login
+NEW-397,Lỗi đăng nhập,Nhân viên trực tổng hợp: Nhân viên báo mật khẩu: Demo!397; không đăng nhập được.; chưa xác định được nguyên nhân.,PASSWORD,Demo!397
+NEW-398,Lỗi API đối tác,Yêu cầu chuyển bộ phận kỹ thuật: Header Authorization: Bearer demo-token-abc trả về 403.; vui lòng kiểm tra cấu hình.,TOKEN,demo-token-abc
+NEW-399,Đăng nhập,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Mật khẩu: Fake!0399; màn hình trắng.; chưa xác định được nguyên nhân.,PASSWORD,Fake!0399
+NEW-400,Hướng dẫn,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Tham khảo https://example.com/help để kiểm tra.; lỗi vẫn tái diễn.,,
+NEW-401,Lỗi giao diện,Qua kiểm tra ban đầu: Khách hàng: không hiển thị nút xác nhận.; cần phản hồi cho bộ phận hỗ trợ.,,
+NEW-402,Hướng dẫn,Nhân viên trực tổng hợp: Tham khảo https://example.com/help để kiểm tra.; đề nghị kiểm tra lại.,,
+NEW-403,Lỗi mail,Yêu cầu chuyển bộ phận kỹ thuật: Gửi đến demo@example.com bị trả lại.; lỗi vẫn tái diễn.,EMAIL,demo@example.com
+NEW-404,CSDL,Ca trực sáng ghi nhận: Schema DEMO_SCHEMA_04 không tồn tại.; vui lòng kiểm tra cấu hình.,DATABASE,DEMO_SCHEMA_04
+NEW-405,Thẻ,Người dùng phản ánh: Yêu cầu kiểm tra: Thẻ 0405 0405 0405 0405 bị khóa.; lỗi vẫn tái diễn.,CARD_NUMBER,0405 0405 0405 0405
+NEW-406,Lỗi portal,Nhân viên trực tổng hợp: Không mở được https://portal.internal.example/login.; đề nghị kiểm tra lại.,INTERNAL_URL,https://portal.internal.example/login
+NEW-407,Dư nợ,Qua kiểm tra ban đầu: Bộ phận hỗ trợ ghi nhận: Dư nợ: 07 triệu đồng; hiển thị sai.; chưa xác định được nguyên nhân.,FINANCIAL_AMOUNT,07 triệu đồng
+NEW-408,Dự án,Thông tin từ bộ phận hỗ trợ: Không mở được tài liệu PROJECT-DEMO-X.; chưa xác định được nguyên nhân.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-409,Nhân sự,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Mã nhân viên NV-DEMO-409 chưa đồng bộ.; lỗi vẫn tái diễn.,EMPLOYEE_ID,NV-DEMO-409
+NEW-410,Nghiệp vụ,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; chưa xác định được nguyên nhân.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-411,Lỗi giao dịch,Qua kiểm tra ban đầu: Số dư: 500411 VNĐ; số tài khoản: 9876543411.; đề nghị kiểm tra lại.,FINANCIAL_AMOUNT; BANK_ACCOUNT,500411 VNĐ; 9876543411
+NEW-412,API,Nội dung yêu cầu bổ sung: API key = fake_key_12; lỗi 401.; cần phản hồi cho bộ phận hỗ trợ.,API_KEY,fake_key_12
+NEW-413,Khóa,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Secret key: fake-secret-413; cần kiểm tra.; đề nghị kiểm tra lại.,SECRET_KEY,fake-secret-413
+NEW-414,Địa chỉ,"Thông tin từ bộ phận hỗ trợ: Địa chỉ: 14 phố Demo, Hà Nội; chưa cập nhật.; vui lòng kiểm tra cấu hình.",ADDRESS,"14 phố Demo, Hà Nội"
+NEW-415,Lương,Nhân viên trực tổng hợp: Bộ phận hỗ trợ ghi nhận: Nhân viên nhận 15 triệu đồng tiền lương nhưng bảng kê sai.; lỗi vẫn tái diễn.,SALARY,15 triệu đồng
+NEW-416,Dự án,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Không mở được tài liệu PROJECT-DEMO-X.; cần phản hồi cho bộ phận hỗ trợ.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-417,Dư nợ,Nội dung yêu cầu bổ sung: Dư nợ: 17 triệu đồng; hiển thị sai.; chưa xác định được nguyên nhân.,FINANCIAL_AMOUNT,17 triệu đồng
+NEW-418,Nhân sự,Yêu cầu chuyển bộ phận kỹ thuật: Mã nhân viên NV-DEMO-18 chưa đồng bộ.; lỗi vẫn tái diễn.,EMPLOYEE_ID,NV-DEMO-18
+NEW-419,Kết nối DB,Nội dung yêu cầu bổ sung: Bộ phận hỗ trợ ghi nhận: IP 419.9.9.419 timeout.; lỗi vẫn tái diễn.,IP_ADDRESS,419.9.9.419
+NEW-420,Hiệu năng,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Ứng dụng phản hồi chậm sau khi cập nhật.; đề nghị kiểm tra lại.,,
+NEW-421,Giao diện,Nhân viên trực tổng hợp: Khách hàng: không thấy nút tiếp tục.; chưa xác định được nguyên nhân.,,
+NEW-422,Tra cứu,Qua kiểm tra ban đầu: Mã ticket 123456789012 chưa có phản hồi.; chưa xác định được nguyên nhân.,,
+NEW-423,Mất kết nối,Qua kiểm tra ban đầu: Không ping được 23.23.23.23 từ máy trạm.; vui lòng kiểm tra cấu hình.,IP_ADDRESS,23.23.23.23
+NEW-424,API,Khi kiểm tra trên môi trường thử nghiệm: Bộ phận hỗ trợ ghi nhận: API key = fake_key_424; lỗi 401.; đề nghị kiểm tra lại.,API_KEY,fake_key_424
+NEW-425,Địa chỉ,"Người dùng phản ánh: Yêu cầu kiểm tra: Địa chỉ: 425 phố Demo, Hà Nội; chưa cập nhật.; vui lòng kiểm tra cấu hình.",ADDRESS,"425 phố Demo, Hà Nội"
+NEW-426,Nghiệp vụ,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; lỗi vẫn tái diễn.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-427,Thẻ,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Thẻ 0427 0427 0427 0427 bị khóa.; đề nghị kiểm tra lại.,CARD_NUMBER,0427 0427 0427 0427
+NEW-428,Tài khoản,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Username: demo_user428; không có quyền.; cần phản hồi cho bộ phận hỗ trợ.,USERNAME,demo_user428
+NEW-429,CSDL,Nội dung yêu cầu bổ sung: Bộ phận hỗ trợ ghi nhận: Schema DEMO_SCHEMA_429 không tồn tại.; đề nghị kiểm tra lại.,DATABASE,DEMO_SCHEMA_429
+NEW-430,Dư nợ,Nội dung yêu cầu bổ sung: Dư nợ: 30 triệu đồng; hiển thị sai.; cần phản hồi cho bộ phận hỗ trợ.,FINANCIAL_AMOUNT,30 triệu đồng
+NEW-431,Tài khoản,Nhân viên trực tổng hợp: Bộ phận hỗ trợ ghi nhận: Username: demo_user431; không có quyền.; vui lòng kiểm tra cấu hình.,USERNAME,demo_user431
+NEW-432,Mất kết nối,Người dùng phản ánh: Không ping được 32.32.32.32 từ máy trạm.; lỗi vẫn tái diễn.,IP_ADDRESS,32.32.32.32
+NEW-433,Tài khoản,Thông tin từ bộ phận hỗ trợ: Bộ phận hỗ trợ ghi nhận: Username: demo_user433; không có quyền.; lỗi vẫn tái diễn.,USERNAME,demo_user433
+NEW-434,Lỗi HRM,Nội dung yêu cầu bổ sung: Mã nhân viên: NV-DEMO-34; chưa đồng bộ.; đề nghị kiểm tra lại.,EMPLOYEE_ID,NV-DEMO-34
+NEW-435,Nhân sự,Người dùng phản ánh: Bộ phận hỗ trợ ghi nhận: Mã nhân viên NV-DEMO-435 chưa đồng bộ.; chưa xác định được nguyên nhân.,EMPLOYEE_ID,NV-DEMO-435
+NEW-436,Lỗi dự án,Thông tin từ bộ phận hỗ trợ: Dự án mật: DEMO ORION; không mở được tài liệu.; đề nghị kiểm tra lại.,CONFIDENTIAL_PROJECT,DEMO ORION
+NEW-437,Lỗi API,Khi kiểm tra trên môi trường thử nghiệm: API Key=demo_key_37; phản hồi 401.; đề nghị kiểm tra lại.,API_KEY,demo_key_37
+NEW-438,Dự án,Khi kiểm tra trên môi trường thử nghiệm: Không mở được tài liệu PROJECT-DEMO-X.; cần phản hồi cho bộ phận hỗ trợ.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-439,API,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: API key = fake_key_439; lỗi 401.; lỗi vẫn tái diễn.,API_KEY,fake_key_439
+NEW-440,Hiệu năng,Nội dung yêu cầu bổ sung: Ứng dụng phản hồi chậm sau khi cập nhật.; vui lòng kiểm tra cấu hình.,,
+NEW-441,Giao diện,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Khách hàng: không thấy nút tiếp tục.; lỗi vẫn tái diễn.,,
+NEW-442,Yêu cầu hỗ trợ,Người dùng phản ánh: Mã yêu cầu 123456789012 đang chờ xử lý.; vui lòng kiểm tra cấu hình.,,
+NEW-443,Hồ sơ,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: CCCD 000000000443 chưa cập nhật.; chưa xác định được nguyên nhân.,CCCD,000000000443
+NEW-444,Lương,Qua kiểm tra ban đầu: Bộ phận hỗ trợ ghi nhận: Nhân viên nhận 44 triệu đồng tiền lương nhưng bảng kê sai.; lỗi vẫn tái diễn.,SALARY,44 triệu đồng
+NEW-445,CSDL,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Schema DEMO_SCHEMA_445 không tồn tại.; chưa xác định được nguyên nhân.,DATABASE,DEMO_SCHEMA_445
+NEW-446,Thẻ,Ca trực sáng ghi nhận: Thẻ 0446 0446 0446 0446 bị khóa.; chưa xác định được nguyên nhân.,CARD_NUMBER,0446 0446 0446 0446
+NEW-447,Địa chỉ,"Qua kiểm tra ban đầu: Địa chỉ: 47 phố Demo, Hà Nội; chưa cập nhật.; đề nghị kiểm tra lại.",ADDRESS,"47 phố Demo, Hà Nội"
+NEW-448,Địa chỉ,"Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: Địa chỉ: 448 phố Demo, Hà Nội; chưa cập nhật.; vui lòng kiểm tra cấu hình.",ADDRESS,"448 phố Demo, Hà Nội"
+NEW-449,Nghiệp vụ,Nội dung yêu cầu bổ sung: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; cần phản hồi cho bộ phận hỗ trợ.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-450,Nghiệp vụ,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; lỗi vẫn tái diễn.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-451,Email,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Không gửi được thư tới test451@example.com.; đề nghị kiểm tra lại.,EMAIL,test451@example.com
+NEW-452,Máy chủ,Nội dung yêu cầu bổ sung: Máy chủ demo-db-52 không phản hồi.; vui lòng kiểm tra cấu hình.,HOSTNAME,demo-db-52
+NEW-453,OTP,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Anh Phạm Minh Demo báo số 453 453 0453 chưa nhận mã.; cần phản hồi cho bộ phận hỗ trợ.,PERSON; PHONE,Phạm Minh Demo; 453 453 0453
+NEW-454,Lỗi hồ sơ,Nội dung yêu cầu bổ sung: CCCD 000000000454 không đồng bộ.; cần phản hồi cho bộ phận hỗ trợ.,CCCD,000000000454
+NEW-455,Không nhận OTP,Ca trực sáng ghi nhận: Khách hàng Trần Minh Demo dùng số 0912345455 nhưng chưa nhận OTP.; vui lòng kiểm tra cấu hình.,PERSON; PHONE,Trần Minh Demo; 0912345455
+NEW-456,Portal,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Không truy cập được https://portal.demo.internal/help.; lỗi vẫn tái diễn.,INTERNAL_URL,https://portal.demo.internal/help
+NEW-457,Dự án,Khi kiểm tra trên môi trường thử nghiệm: Bộ phận hỗ trợ ghi nhận: Không mở được tài liệu PROJECT-DEMO-X.; lỗi vẫn tái diễn.,CONFIDENTIAL_PROJECT,PROJECT-DEMO-X
+NEW-458,Nhân sự,Yêu cầu chuyển bộ phận kỹ thuật: Bộ phận hỗ trợ ghi nhận: Mã nhân viên NV-DEMO-458 chưa đồng bộ.; vui lòng kiểm tra cấu hình.,EMPLOYEE_ID,NV-DEMO-458
+NEW-459,Thẻ,Qua kiểm tra ban đầu: Thẻ 0459 0459 0459 0459 bị khóa.; đề nghị kiểm tra lại.,CARD_NUMBER,0459 0459 0459 0459
+NEW-460,Báo cáo,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Không tải được báo cáo tổng hợp.; cần phản hồi cho bộ phận hỗ trợ.,,
+NEW-461,Hướng dẫn,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Tham khảo https://example.com/help để kiểm tra.; đề nghị kiểm tra lại.,,
+NEW-462,Báo cáo,Khi kiểm tra trên môi trường thử nghiệm: Không tải được báo cáo tổng hợp.; lỗi vẫn tái diễn.,,
+NEW-463,Lỗi HRM,Thông tin từ bộ phận hỗ trợ: Mã nhân viên: NV-DEMO-63; chưa đồng bộ.; cần phản hồi cho bộ phận hỗ trợ.,EMPLOYEE_ID,NV-DEMO-63
+NEW-464,Kết nối DB,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: IP 464.4.4.464 timeout.; lỗi vẫn tái diễn.,IP_ADDRESS,464.4.4.464
+NEW-465,Lỗi liên hệ,Khi kiểm tra trên môi trường thử nghiệm: SĐT 465 465 0465 không cập nhật được.; vui lòng kiểm tra cấu hình.,PHONE,465 465 0465
+NEW-466,Khóa,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Secret key: fake-secret-466; cần kiểm tra.; lỗi vẫn tái diễn.,SECRET_KEY,fake-secret-466
+NEW-467,Thẻ,Nhân viên trực tổng hợp: Thẻ 0467 0467 0467 0467 bị khóa.; cần phản hồi cho bộ phận hỗ trợ.,CARD_NUMBER,0467 0467 0467 0467
+NEW-468,Portal,Người dùng phản ánh: Không truy cập được https://portal.demo.internal/help.; chưa xác định được nguyên nhân.,INTERNAL_URL,https://portal.demo.internal/help
+NEW-469,Lỗi dữ liệu,Qua kiểm tra ban đầu: Dư nợ: 69 triệu đồng; hiển thị sai.; lỗi vẫn tái diễn.,FINANCIAL_AMOUNT,69 triệu đồng
+NEW-470,Máy chủ,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: Máy chủ demo-db-470 không phản hồi.; đề nghị kiểm tra lại.,HOSTNAME,demo-db-470
+NEW-471,Máy chủ,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Máy chủ demo-db-471 không phản hồi.; cần phản hồi cho bộ phận hỗ trợ.,HOSTNAME,demo-db-471
+NEW-472,Hồ sơ,Người dùng phản ánh: Bộ phận hỗ trợ ghi nhận: CCCD 000000000472 chưa cập nhật.; chưa xác định được nguyên nhân.,CCCD,000000000472
+NEW-473,Kết nối,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Header Authorization: Bearer fake-bearer-473 bị từ chối.; vui lòng kiểm tra cấu hình.,TOKEN,fake-bearer-473
+NEW-474,Hồ sơ,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: CCCD 000000000474 chưa cập nhật.; đề nghị kiểm tra lại.,CCCD,000000000474
+NEW-475,Email,Nhân viên trực tổng hợp: Không gửi được thư tới test75@example.com.; đề nghị kiểm tra lại.,EMAIL,test75@example.com
+NEW-476,CSDL,Khi kiểm tra trên môi trường thử nghiệm: Bộ phận hỗ trợ ghi nhận: Schema DEMO_SCHEMA_476 không tồn tại.; vui lòng kiểm tra cấu hình.,DATABASE,DEMO_SCHEMA_476
+NEW-477,Hồ sơ,Người dùng phản ánh: CCCD 000000000477 chưa cập nhật.; chưa xác định được nguyên nhân.,CCCD,000000000477
+NEW-478,Nghiệp vụ,Nội dung yêu cầu bổ sung: Quy tắc nội bộ: duyệt hồ sơ theo nhóm thử nghiệm; lỗi cấu hình.; đề nghị kiểm tra lại.,BUSINESS_SECRET,duyệt hồ sơ theo nhóm thử nghiệm
+NEW-479,Lỗi tài khoản,Ca trực sáng ghi nhận: username: demo_admin; bị khóa.; đề nghị kiểm tra lại.,USERNAME,demo_admin
+NEW-480,Lỗi giao diện,Nhân viên trực tổng hợp: Khách hàng: không hiển thị nút xác nhận.; đề nghị kiểm tra lại.,,
+NEW-481,Lỗi ứng dụng,Yêu cầu chuyển bộ phận kỹ thuật: Ứng dụng báo lỗi 500 khi mở màn hình.; vui lòng kiểm tra cấu hình.,,
+NEW-482,Yêu cầu hỗ trợ,Nội dung yêu cầu bổ sung: Mã yêu cầu 123456789012 đang chờ xử lý.; chưa xác định được nguyên nhân.,,
+NEW-483,Kết nối,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Header Authorization: Bearer fake-bearer-483 bị từ chối.; vui lòng kiểm tra cấu hình.,TOKEN,fake-bearer-483
+NEW-484,Lỗi quy tắc,Nội dung yêu cầu bổ sung: Quy tắc nội bộ: Hạn mức demo 250 triệu; chưa cập nhật.; đề nghị kiểm tra lại.,BUSINESS_SECRET,Hạn mức demo 250 triệu
+NEW-485,Dư nợ,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Dư nợ: 85 triệu đồng; hiển thị sai.; cần phản hồi cho bộ phận hỗ trợ.,FINANCIAL_AMOUNT,85 triệu đồng
+NEW-486,Mất kết nối,Khi kiểm tra trên môi trường thử nghiệm: Không ping được 86.86.86.86 từ máy trạm.; lỗi vẫn tái diễn.,IP_ADDRESS,86.86.86.86
+NEW-487,Địa chỉ,"Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Địa chỉ: 487 phố Demo, Hà Nội; chưa cập nhật.; lỗi vẫn tái diễn.",ADDRESS,"487 phố Demo, Hà Nội"
+NEW-488,Đăng nhập,Người dùng phản ánh: Yêu cầu kiểm tra: Mật khẩu: Fake!0488; màn hình trắng.; cần phản hồi cho bộ phận hỗ trợ.,PASSWORD,Fake!0488
+NEW-489,Email,Khi kiểm tra trên môi trường thử nghiệm: Bộ phận hỗ trợ ghi nhận: Không gửi được thư tới test489@example.com.; đề nghị kiểm tra lại.,EMAIL,test489@example.com
+NEW-490,Máy chủ,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Máy chủ demo-db-490 không phản hồi.; lỗi vẫn tái diễn.,HOSTNAME,demo-db-490
+NEW-491,Lỗi thông tin,"Nhân viên trực tổng hợp: Địa chỉ: 91 đường Demo, Hà Nội; không lưu được.; đề nghị kiểm tra lại.",ADDRESS,"91 đường Demo, Hà Nội"
+NEW-492,Khóa,Yêu cầu chuyển bộ phận kỹ thuật: Bộ phận hỗ trợ ghi nhận: Secret key: fake-secret-492; cần kiểm tra.; vui lòng kiểm tra cấu hình.,SECRET_KEY,fake-secret-492
+NEW-493,Lỗi hồ sơ,Ca trực sáng ghi nhận: CCCD 000000000493 không đồng bộ.; cần phản hồi cho bộ phận hỗ trợ.,CCCD,000000000493
+NEW-494,Giao dịch,Qua kiểm tra ban đầu: STK: 000123456494; chưa nhận tiền.; vui lòng kiểm tra cấu hình.,BANK_ACCOUNT,000123456494
+NEW-495,Đăng nhập,Người dùng phản ánh: Mật khẩu: Fake!0495; màn hình trắng.; vui lòng kiểm tra cấu hình.,PASSWORD,Fake!0495
+NEW-496,Đăng nhập,Yêu cầu chuyển bộ phận kỹ thuật: Mật khẩu: Fake!0496; màn hình trắng.; lỗi vẫn tái diễn.,PASSWORD,Fake!0496
+NEW-497,Dư nợ,Qua kiểm tra ban đầu: Dư nợ: 97 triệu đồng; hiển thị sai.; vui lòng kiểm tra cấu hình.,FINANCIAL_AMOUNT,97 triệu đồng
+NEW-498,Lỗi đăng nhập,Thông tin từ bộ phận hỗ trợ: Nhân viên báo mật khẩu: Demo!498; không đăng nhập được.; lỗi vẫn tái diễn.,PASSWORD,Demo!498
+NEW-499,Lỗi liên hệ,Thông tin từ bộ phận hỗ trợ: SĐT 499 499 0499 không cập nhật được.; lỗi vẫn tái diễn.,PHONE,499 499 0499
+NEW-500,Lỗi ứng dụng,Ca trực sáng ghi nhận: Ứng dụng báo lỗi 500 khi mở màn hình.; lỗi vẫn tái diễn.,,
