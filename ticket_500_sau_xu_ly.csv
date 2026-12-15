@@ -202,7 +202,7 @@ NEW-200,Giao diện,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tr
 NEW-201,Giao diện,Người dùng phản ánh: Khách hàng: không thấy nút tiếp tục.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
 NEW-202,Hướng dẫn,Người dùng phản ánh: Tham khảo https://example.com/help để kiểm tra.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
 NEW-203,Hồ sơ,Yêu cầu chuyển bộ phận kỹ thuật: Bộ phận hỗ trợ ghi nhận: CCCD [CCCD] chưa cập nhật.; vui lòng kiểm tra cấu hình.,REVIEW_REQUIRED
-NEW-204,Kết nối DB,Qua kiểm tra ban đầu: IP 204.4.4.04 timeout.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
+NEW-204,Kết nối DB,"Từ khi kết nối VPN, em không truy cập được CSDL thử nghiệm tại fd42:7b3a:91c5:10::21. Kết nối hết thời gian chờ sau 30 giây.",REVIEW_REQUIRED
 NEW-205,Tra soát thẻ,Yêu cầu chuyển bộ phận kỹ thuật: Thẻ [CARD_NUMBER] bị từ chối.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
 NEW-206,Địa chỉ,Qua kiểm tra ban đầu: Địa chỉ: [ADDRESS]; chưa cập nhật.; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
 NEW-207,Email,Thông tin từ bộ phận hỗ trợ: Bộ phận hỗ trợ ghi nhận: Không gửi được thư tới [EMAIL].; vui lòng kiểm tra cấu hình.,REVIEW_REQUIRED
@@ -263,7 +263,7 @@ NEW-261,Hiệu năng,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu ki
 NEW-262,Lỗi trình duyệt,Yêu cầu chuyển bộ phận kỹ thuật: Không mở được https://example.com trên trình duyệt.; lỗi vẫn tái diễn.,REVIEW_REQUIRED
 NEW-263,Lỗi mail,Ca trực sáng ghi nhận: Gửi đến [EMAIL] bị trả lại.; lỗi vẫn tái diễn.,REVIEW_REQUIRED
 NEW-264,Tài khoản,Người dùng phản ánh: Yêu cầu kiểm tra: Username: [USERNAME]; không có quyền.; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
-NEW-265,Kết nối DB,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: IP 265.5.5.265 timeout.; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
+NEW-265,Kết nối DB,"Sau khi chuyển sang máy chủ dự phòng, ứng dụng báo lỗi kết nối tới [fd42:7b3a:91c5:20::15]:5432. Nhờ kiểm tra giúp.",REVIEW_REQUIRED
 NEW-266,Portal,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Không truy cập được [INTERNAL_URL].; lỗi vẫn tái diễn.,REVIEW_REQUIRED
 NEW-267,Lỗi cấu hình,Ca trực sáng ghi nhận: Secret Key: [SECRET_KEY]; không hợp lệ.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
 NEW-268,Lương,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: Nhân viên nhận [SALARY] tiền lương nhưng bảng kê sai.; lỗi vẫn tái diễn.,REVIEW_REQUIRED
@@ -287,7 +287,7 @@ NEW-285,Tra soát,Yêu cầu chuyển bộ phận kỹ thuật: STK: [BANK_ACCOU
 NEW-286,Email,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Không gửi được thư tới [EMAIL].; vui lòng kiểm tra cấu hình.,REVIEW_REQUIRED
 NEW-287,Hồ sơ,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: CCCD [CCCD] chưa cập nhật.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
 NEW-288,OTP,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Anh [PERSON] báo số [PHONE] chưa nhận mã.; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
-NEW-289,Kết nối DB,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: IP 289.9.9.289 timeout.; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
+NEW-289,Lỗi mở tài liệu,Em được thêm vào nhóm dự án PROJECT-ASTER-26 từ hôm qua nhưng vẫn chưa mở được thư mục tài liệu thiết kế.,REVIEW_REQUIRED
 NEW-290,Hồ sơ,Thông tin từ bộ phận hỗ trợ: CCCD [CCCD] chưa cập nhật.; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
 NEW-291,Dư nợ,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Dư nợ: [FINANCIAL_AMOUNT]; hiển thị sai.; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
 NEW-292,Portal,Nội dung yêu cầu bổ sung: Không truy cập được [INTERNAL_URL].; lỗi vẫn tái diễn.,REVIEW_REQUIRED
@@ -296,7 +296,7 @@ NEW-294,Hồ sơ,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: 
 NEW-295,API,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: API key = [API_KEY]; lỗi 401.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
 NEW-296,Dư nợ,Nội dung yêu cầu bổ sung: Bộ phận hỗ trợ ghi nhận: Dư nợ: [FINANCIAL_AMOUNT]; hiển thị sai.; lỗi vẫn tái diễn.,REVIEW_REQUIRED
 NEW-297,CSDL,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Schema [DATABASE] không tồn tại.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
-NEW-298,Kết nối DB,Nội dung yêu cầu bổ sung: IP 298.8.8.98 timeout.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
+NEW-298,Lỗi đồng bộ thư mục,"Sau khi đổi máy, thư mục dùng chung của dự án PROJECT-LUMEN-07 không còn đồng bộ về máy mới.",REVIEW_REQUIRED
 NEW-299,Kết nối,Nhân viên trực tổng hợp: Header Authorization: Bearer [TOKEN] bị từ chối.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
 NEW-300,Giao diện,Nội dung yêu cầu bổ sung: Khách hàng: không thấy nút tiếp tục.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
 NEW-301,Hướng dẫn,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Tham khảo https://example.com/help để kiểm tra.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
@@ -317,7 +317,7 @@ NEW-315,Nghiệp vụ,Người dùng phản ánh: Quy tắc nội bộ: [BUSINES
 NEW-316,Lỗi API,Khi kiểm tra trên môi trường thử nghiệm: API Key=[API_KEY]; phản hồi 401.; vui lòng kiểm tra cấu hình.,REVIEW_REQUIRED
 NEW-317,Lương,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: Nhân viên nhận [SALARY] tiền lương nhưng bảng kê sai.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
 NEW-318,Khóa,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: Secret key: [SECRET_KEY]; cần kiểm tra.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
-NEW-319,Kết nối DB,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: IP 319.9.9.319 timeout.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
+NEW-319,Thiếu quyền truy cập,Nhờ kiểm tra quyền xem bảng tiến độ của dự án PROJECT-NOVA-18. Em mở liên kết thì hệ thống báo từ chối truy cập.,REVIEW_REQUIRED
 NEW-320,Tra cứu,Khi kiểm tra trên môi trường thử nghiệm: Mã ticket 123456789012 chưa có phản hồi.; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
 NEW-321,Tra cứu,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: Mã ticket 123456789012 chưa có phản hồi.; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
 NEW-322,Yêu cầu hỗ trợ,Thông tin từ bộ phận hỗ trợ: Mã yêu cầu 123456789012 đang chờ xử lý.; vui lòng kiểm tra cấu hình.,REVIEW_REQUIRED
@@ -327,7 +327,7 @@ NEW-325,Giao dịch,Người dùng phản ánh: STK: [BANK_ACCOUNT]; chưa nhậ
 NEW-326,Dự án,Yêu cầu chuyển bộ phận kỹ thuật: Yêu cầu kiểm tra: Không mở được tài liệu [CONFIDENTIAL_PROJECT].; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
 NEW-327,Thẻ,Nội dung yêu cầu bổ sung: Bộ phận hỗ trợ ghi nhận: Thẻ [CARD_NUMBER] bị khóa.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
 NEW-328,Lỗi mail,Nhân viên trực tổng hợp: Gửi đến [EMAIL] bị trả lại.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
-NEW-329,Lỗi truy cập,"Nhân viên trực tổng hợp: Tài khoản [USERNAME] bị khóa, IP 329.329.9.29.; lỗi vẫn tái diễn.",REVIEW_REQUIRED
+NEW-329,Lỗi truy cập,Tài khoản [USERNAME] bị khóa sau nhiều lần đăng nhập từ địa chỉ fd42:7b3a:91c5:40::3a. Nhờ kiểm tra lịch sử truy cập.,REVIEW_REQUIRED
 NEW-330,OTP,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Anh [PERSON] báo số [PHONE] chưa nhận mã.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
 NEW-331,API,Thông tin từ bộ phận hỗ trợ: API key = [API_KEY]; lỗi 401.; vui lòng kiểm tra cấu hình.,REVIEW_REQUIRED
 NEW-332,Không nhận OTP,Yêu cầu chuyển bộ phận kỹ thuật: Khách hàng [PERSON] dùng số [PHONE] nhưng chưa nhận OTP.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
@@ -365,14 +365,14 @@ NEW-363,Hồ sơ,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: CCCD [C
 NEW-364,Nghiệp vụ,Nội dung yêu cầu bổ sung: Quy tắc nội bộ: [BUSINESS_SECRET]; lỗi cấu hình.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
 NEW-365,Thẻ,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: Thẻ [CARD_NUMBER] bị khóa.; vui lòng kiểm tra cấu hình.,REVIEW_REQUIRED
 NEW-366,Lỗi máy chủ,Yêu cầu chuyển bộ phận kỹ thuật: hostname: [HOSTNAME]; dịch vụ bị dừng.; lỗi vẫn tái diễn.,REVIEW_REQUIRED
-NEW-367,Kết nối DB,Người dùng phản ánh: IP 367.7.7.67 timeout.; lỗi vẫn tái diễn.,REVIEW_REQUIRED
+NEW-367,Lỗi tải tài liệu,"Khi tải biên bản nghiệm thu của dự án PROJECT-ORBIT-03 lên kho tài liệu, hệ thống báo không tìm thấy thư mục đích.",REVIEW_REQUIRED
 NEW-368,Máy chủ,Qua kiểm tra ban đầu: Máy chủ [HOSTNAME] không phản hồi.; vui lòng kiểm tra cấu hình.,REVIEW_REQUIRED
 NEW-369,Lỗi dữ liệu,Qua kiểm tra ban đầu: Dư nợ: [FINANCIAL_AMOUNT]; hiển thị sai.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
 NEW-370,Thẻ,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Thẻ [CARD_NUMBER] bị khóa.; vui lòng kiểm tra cấu hình.,REVIEW_REQUIRED
 NEW-371,Tài khoản,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Username: [USERNAME]; không có quyền.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
 NEW-372,Email,Thông tin từ bộ phận hỗ trợ: Không gửi được thư tới [EMAIL].; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
 NEW-373,Nghiệp vụ,Người dùng phản ánh: Yêu cầu kiểm tra: Quy tắc nội bộ: [BUSINESS_SECRET]; lỗi cấu hình.; lỗi vẫn tái diễn.,REVIEW_REQUIRED
-NEW-374,Kết nối DB,Yêu cầu chuyển bộ phận kỹ thuật: IP 374.4.4.74 timeout.; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
+NEW-374,Lỗi chấm công,"Em mới chuyển phòng, nhờ kiểm tra giúp vì máy chấm công chưa nhận mã NV NV-04782 của em.",REVIEW_REQUIRED
 NEW-375,Lỗi portal,Yêu cầu chuyển bộ phận kỹ thuật: Không mở được [INTERNAL_URL].; lỗi vẫn tái diễn.,REVIEW_REQUIRED
 NEW-376,Lương,Qua kiểm tra ban đầu: Nhân viên nhận [SALARY] tiền lương nhưng bảng kê sai.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
 NEW-377,Tra soát,Qua kiểm tra ban đầu: STK: [BANK_ACCOUNT]; giao dịch đang treo.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
@@ -384,9 +384,9 @@ NEW-382,Lỗi ứng dụng,Ca trực sáng ghi nhận: Ứng dụng báo lỗi 5
 NEW-383,Nhân sự,Thông tin từ bộ phận hỗ trợ: Mã nhân viên [EMPLOYEE_ID] chưa đồng bộ.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
 NEW-384,Lỗi HRM,Yêu cầu chuyển bộ phận kỹ thuật: Mã nhân viên: [EMPLOYEE_ID]; chưa đồng bộ.; vui lòng kiểm tra cấu hình.,REVIEW_REQUIRED
 NEW-385,API,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: API key = [API_KEY]; lỗi 401.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
-NEW-386,Kết nối DB,Ca trực sáng ghi nhận: Bộ phận hỗ trợ ghi nhận: IP 386.6.6.386 timeout.; lỗi vẫn tái diễn.,REVIEW_REQUIRED
+NEW-386,Lỗi đăng nhập,Em dùng tên đăng nhập linh.nguyen07 trên cổng nhân sự nhưng hệ thống báo không tìm thấy người dùng.,REVIEW_REQUIRED
 NEW-387,Tài khoản,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Username: [USERNAME]; không có quyền.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
-NEW-388,Lỗi truy cập,"Nội dung yêu cầu bổ sung: Tài khoản [USERNAME] bị khóa, IP 388.388.8.88.; chưa xác định được nguyên nhân.",REVIEW_REQUIRED
+NEW-388,Lỗi truy cập,Tài khoản [USERNAME] đã được mở khóa nhưng vẫn bị từ chối truy cập từ máy có địa chỉ IPv6 fd42:7b3a:91c5:40::5c.,REVIEW_REQUIRED
 NEW-389,Lỗi HRM,Nhân viên trực tổng hợp: Mã nhân viên: [EMPLOYEE_ID]; chưa đồng bộ.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
 NEW-390,Thẻ,Khi kiểm tra trên môi trường thử nghiệm: Yêu cầu kiểm tra: Thẻ [CARD_NUMBER] bị khóa.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
 NEW-391,Lỗi database,Qua kiểm tra ban đầu: Không truy vấn được schema [DATABASE].; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
@@ -417,7 +417,7 @@ NEW-415,Lương,Nhân viên trực tổng hợp: Bộ phận hỗ trợ ghi nh�
 NEW-416,Dự án,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Không mở được tài liệu [CONFIDENTIAL_PROJECT].; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
 NEW-417,Dư nợ,Nội dung yêu cầu bổ sung: Dư nợ: [FINANCIAL_AMOUNT]; hiển thị sai.; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
 NEW-418,Nhân sự,Yêu cầu chuyển bộ phận kỹ thuật: Mã nhân viên [EMPLOYEE_ID] chưa đồng bộ.; lỗi vẫn tái diễn.,REVIEW_REQUIRED
-NEW-419,Kết nối DB,Nội dung yêu cầu bổ sung: Bộ phận hỗ trợ ghi nhận: IP 419.9.9.419 timeout.; lỗi vẫn tái diễn.,REVIEW_REQUIRED
+NEW-419,Lỗi hiển thị hồ sơ,"Trên hồ sơ vay, tên người đứng đơn bị mất dấu. Nhờ kiểm tra giúp, tên đúng trên giấy tờ là Trần Hà An.",REVIEW_REQUIRED
 NEW-420,Hiệu năng,Nội dung yêu cầu bổ sung: Yêu cầu kiểm tra: Ứng dụng phản hồi chậm sau khi cập nhật.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
 NEW-421,Giao diện,Nhân viên trực tổng hợp: Khách hàng: không thấy nút tiếp tục.; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
 NEW-422,Tra cứu,Qua kiểm tra ban đầu: Mã ticket 123456789012 chưa có phản hồi.; chưa xác định được nguyên nhân.,REVIEW_REQUIRED
@@ -462,7 +462,7 @@ NEW-460,Báo cáo,Ca trực sáng ghi nhận: Yêu cầu kiểm tra: Không tả
 NEW-461,Hướng dẫn,Nhân viên trực tổng hợp: Yêu cầu kiểm tra: Tham khảo https://example.com/help để kiểm tra.; đề nghị kiểm tra lại.,REVIEW_REQUIRED
 NEW-462,Báo cáo,Khi kiểm tra trên môi trường thử nghiệm: Không tải được báo cáo tổng hợp.; lỗi vẫn tái diễn.,REVIEW_REQUIRED
 NEW-463,Lỗi HRM,Thông tin từ bộ phận hỗ trợ: Mã nhân viên: [EMPLOYEE_ID]; chưa đồng bộ.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
-NEW-464,Kết nối DB,Qua kiểm tra ban đầu: Yêu cầu kiểm tra: IP 464.4.4.464 timeout.; lỗi vẫn tái diễn.,REVIEW_REQUIRED
+NEW-464,Lỗi chuyển khoản,Em chuyển tiền tới TK thụ hưởng 0004827196 nhưng ứng dụng không hiển thị tên người nhận.,REVIEW_REQUIRED
 NEW-465,Lỗi liên hệ,Khi kiểm tra trên môi trường thử nghiệm: SĐT [PHONE] không cập nhật được.; vui lòng kiểm tra cấu hình.,REVIEW_REQUIRED
 NEW-466,Khóa,Thông tin từ bộ phận hỗ trợ: Yêu cầu kiểm tra: Secret key: [SECRET_KEY]; cần kiểm tra.; lỗi vẫn tái diễn.,REVIEW_REQUIRED
 NEW-467,Thẻ,Nhân viên trực tổng hợp: Thẻ [CARD_NUMBER] bị khóa.; cần phản hồi cho bộ phận hỗ trợ.,REVIEW_REQUIRED
